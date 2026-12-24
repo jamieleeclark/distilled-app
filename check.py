@@ -18,6 +18,7 @@ for e in E:
     for s in e.get('steps') or []:
         if not s.get('t') or not isinstance(s.get('p'), str) or not isinstance(s.get('x'), list) or not isinstance(s.get('e'), list): bad.append(f'{k}: a step is incomplete')
     if e.get('img') != f'{BASE}img/{k}.jpg' or not os.path.isfile(f'v1/img/{k}.jpg'): bad.append(f'{k}: picture')
+    if not os.path.isfile(f'v1/wid/{k}.jpg'): bad.append(f'{k}: small picture for the widget')
     if e.get('audio') and (e.get('audioUrl') != f'{BASE}audio/{k}.mp3' or not os.path.isfile(f'v1/audio/{k}.mp3')): bad.append(f'{k}: audio')
     if not e.get('audio') and 'audioUrl' in e: bad.append(f'{k}: audioUrl without audio')
     if e.get('off') and e.get('pop'): bad.append(f'{k}: hidden but popular')

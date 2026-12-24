@@ -4,6 +4,7 @@ The DistillED iPhone app collects its editions from here, so a new edition reach
 
 - `v1/editions.json`: every edition, newest first
 - `v1/img/`: one picture for each edition
+- `v1/wid/`: the same pictures at 800 x 421, for the Home Screen widget
 - `v1/audio/`: one recording for each edition that has audio
 - `check.py`: run this before publishing any change
 
