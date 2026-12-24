@@ -1,0 +1,33 @@
+"""Checks v1/editions.json before it is published. Prints OK, or every problem found.
+Give it an older copy to compare with: python3 check.py old.json"""
+import json, os, re, sys
+BASE = 'https://jamieleeclark.github.io/distilled-app/v1/'
+bad = []
+E = json.load(open('v1/editions.json', encoding='utf-8'))
+ids = [e.get('id') for e in E]
+if len(set(ids)) != len(ids): bad.append('two editions share an id')
+for e in E:
+    k = e.get('id', '?')
+    if not re.fullmatch(r'[a-z0-9-]+', k): bad.append(f'{k}: id')
+    for f in ('t', 'sub', 'd', 'idea'):
+        if not isinstance(e.get(f), str) or not e[f]: bad.append(f'{k}: {f} is missing')
+    if not re.fullmatch(r'\d{4}-\d\d-\d\d', e.get('d', '')): bad.append(f'{k}: date')
+    for f in ('tags', 'what', 'IS', 'NOT', 'why', 'steps', 'q'):
+        if not isinstance(e.get(f), list): bad.append(f'{k}: {f} is not a list')
+    if not e.get('tags') or not e.get('steps'): bad.append(f'{k}: needs tags and steps')
+    for s in e.get('steps') or []:
+        if not s.get('t') or not isinstance(s.get('p'), str) or not isinstance(s.get('x'), list) or not isinstance(s.get('e'), list): bad.append(f'{k}: a step is incomplete')
+    if e.get('img') != f'{BASE}img/{k}.jpg' or not os.path.isfile(f'v1/img/{k}.jpg'): bad.append(f'{k}: picture')
+    if e.get('audio') and (e.get('audioUrl') != f'{BASE}audio/{k}.mp3' or not os.path.isfile(f'v1/audio/{k}.mp3')): bad.append(f'{k}: audio')
+    if not e.get('audio') and 'audioUrl' in e: bad.append(f'{k}: audioUrl without audio')
+    if e.get('off') and e.get('pop'): bad.append(f'{k}: hidden but popular')
+if sorted(e['pop'] for e in E if e.get('pop')) != [1, 2, 3, 4, 5, 6]: bad.append('Popular should be 1 to 6')
+if len(sys.argv) > 1:
+    new = {e['id']: e for e in E}
+    for o in json.load(open(sys.argv[1], encoding='utf-8')):
+        n = new.get(o['id'])
+        if not n: bad.append(f"{o['id']}: has been removed"); continue
+        diff = [f for f in set(o) | set(n) if o.get(f) != n.get(f) and f not in ('pop', 'audio', 'audioUrl')]
+        if diff: bad.append(f"{o['id']}: changed {diff}")
+print('\n'.join(bad) if bad else f'OK, {len(E)} editions')
+sys.exit(bool(bad))

@@ -1,1 +1,12 @@
-# distilled-app
+# DistillED app editions
+
+The DistillED iPhone app collects its editions from here, so a new edition reaches teachers without an app update.
+
+- `v1/editions.json`: every edition, newest first
+- `v1/img/`: one picture for each edition
+- `v1/audio/`: one recording for each edition that has audio
+- `check.py`: run this before publishing any change
+
+Never remove an edition, because teachers may have saved steps from it.
+
+© Jamie Clark. DistillED is a newsletter for teachers: https://newsletter.jamieleeclark.com
