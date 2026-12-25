@@ -5596,7 +5596,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/weekly-monthly-review.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/weekly-monthly-review.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/weekly-monthly-review.mp3",
+  "branded": true
  },
  {
   "id": "require-and-monitor-independent-practice",
@@ -5724,7 +5725,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/require-and-monitor-independent-practice.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/require-and-monitor-independent-practice.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/require-and-monitor-independent-practice.mp3",
+  "branded": true
  },
  {
   "id": "provide-scaffolds-for-difficult-tasks",
@@ -5984,7 +5986,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/obtain-a-high-success-rate.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/obtain-a-high-success-rate.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/obtain-a-high-success-rate.mp3",
+  "branded": true
  },
  {
   "id": "guide-student-practice",
@@ -6212,7 +6215,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/provide-models.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/provide-models.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/provide-models.mp3",
+  "branded": true
  },
  {
   "id": "ask-a-large-number-of-questions",
