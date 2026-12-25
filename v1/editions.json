@@ -310,7 +310,7 @@
   "idea": "An activity is only formative if the evidence changes what happens next.",
   "what": [
    "Formative assessment is the process of gathering and using evidence of learning to make better-informed decisions about what happens next. A hinge question, a mini-whiteboard check or an exit ticket can all be formative. What makes them formative is not the activity itself, but how the evidence is used to move learning forward.",
-   "To capture this idea, Wiliam and Thompson combine three fundamental processes of learning (where the learner is going, where the learner is right now and how to get there) with three agents of learning (the teacher, their peers and the learner themselves). The result is a framework of five key formative assessment strategies, illustrated below."
+   "To capture this idea, Wiliam and Thompson combine three fundamental processes of learning (where the learner is going, where the learner is right now and how to get there) with three agents of learning (the teacher, their peers and the learner themselves). The result is a framework of five strategies: clarifying learning intentions and success criteria, eliciting evidence of learning, providing feedback that moves learning forward, activating students as resources for one another, and activating students as owners of their own learning."
   ],
   "IS": [
    [
@@ -462,7 +462,7 @@
   ],
   "idea": "A short, independent cognitive challenge that students begin the minute they walk through the door.",
   "what": [
-   "A Do Now is a short, independent cognitive challenge that students begin the minute they walk through the door. It builds <b>Classroom Culture</b>, giving every lesson the same purposeful start and reinforcing a routine students can run without being told. It also builds <b>Retrieval Practice</b>, activating what students already know and warming up the knowledge your lesson is about to build on. The awesome Doug Lemov, in <i>Teach Like a Champion</i>, put it plainly:"
+   "A Do Now is a short, independent cognitive challenge that students begin the minute they walk through the door. It builds <b>Classroom Culture</b>, giving every lesson the same purposeful start and reinforcing a routine students can run without being told. It also builds <b>Retrieval Practice</b>, activating what students already know and warming up the knowledge your lesson is about to build on. As Doug Lemov argues in <i>Teach Like a Champion</i>, a Do Now lets learning start before the teaching does, so no lesson time is lost while students settle."
   ],
   "IS": [
    [
@@ -507,7 +507,7 @@
   "why": [
    [
     "They Make Retrieval Effortful",
-    "As we know, retrieving information from memory strengthens it and makes it far more accessible in future than re-reading or reviewing ever does. This is why Do Now questions must be designed carefully: effortful retrieval beats passive review. Robert Bjork still puts it best:"
+    "As we know, retrieving information from memory strengthens it and makes it far more accessible in future than re-reading or reviewing ever does. This is why Do Now questions must be designed carefully: effortful retrieval beats passive review. As Robert Bjork reminds us, learners need to produce information, not just have it presented to them. Even a wrong guess helps, provided it’s a genuine attempt and feedback follows."
    ],
    [
     "They Make Retrieval Overt",
@@ -672,7 +672,7 @@
    ],
    [
     "Attention Needs to Shift",
-    "Finally, attention isn't a single state. Keller, Davidesco and Tanner (2020) distinguish between external attention (directed towards the teacher, a diagram, a text or a demonstration) and internal attention (directed towards recalling, reasoning and connecting ideas). Good explicit instruction deliberately alternates between the two. Anita Archer and Charles Hughes describe this as:"
+    "Finally, attention isn't a single state. Keller, Davidesco and Tanner (2020) distinguish between external attention (directed towards the teacher, a diagram, a text or a demonstration) and internal attention (directed towards recalling, reasoning and connecting ideas). Good explicit instruction deliberately alternates between the two. As Anita Archer and Charles Hughes point out, when instruction is interactive and students respond constantly, attention and learning both increase."
    ]
   ],
   "steps": [
@@ -6091,7 +6091,7 @@
   ],
   "idea": "Deliberately asking students to bring information to mind from long-term memory.",
   "what": [
-   "Retrieval practice means deliberately asking students to bring information to mind from long-term memory, rather than re-reading, copying, or listening to it again. Classic examples of retrieval practice include:",
+   "Retrieval practice means deliberately asking students to bring information to mind from long-term memory, rather than re-reading, copying, or listening to it again. Classic examples include answering questions without notes (cold questions and low-stakes quizzes), recalling definitions or processes (self-explanation and flashcards), and writing what you remember before checking (brain dumps and whiteboard responses).",
    "When students are asked to retrieve information after some forgetting, the effort required to reconstruct knowledge strengthens memory and makes learning more durable over time. As Robert Bjork describes, this benefit depends on <i>desirable difficulty</i>: retrieval needs to be effortful enough to stretch memory, but not so hard that weak understanding or excessive complexity overwhelms learning."
   ],
   "IS": [
