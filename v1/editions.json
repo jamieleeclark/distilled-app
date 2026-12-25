@@ -920,9 +920,10 @@
     "When it is long and complex, because students can go back and re-read it."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/transient-information.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/transient-information.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/transient-information.mp3"
  },
  {
   "id": "the-redundancy-effect",
@@ -1069,9 +1070,10 @@
     "When they are still learning to decode, or meeting new vocabulary."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-redundancy-effect.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-redundancy-effect.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/the-redundancy-effect.mp3"
  },
  {
   "id": "the-split-attention-effect",
@@ -1225,9 +1227,10 @@
     "When prior knowledge is limited, the material is complex, and students must connect separate sources to understand it."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-split-attention-effect.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-split-attention-effect.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/the-split-attention-effect.mp3"
  },
  {
   "id": "element-interactivity",
@@ -1375,9 +1378,10 @@
     "Once the parts are secure, because the same content then asks less of working memory."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/element-interactivity.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/element-interactivity.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/element-interactivity.mp3"
  },
  {
   "id": "cognitive-load-theory",
@@ -1966,9 +1970,10 @@
     "Closure has to be experienced, not just declared."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/attention-residue.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/attention-residue.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/attention-residue.mp3"
  },
  {
   "id": "classroom-layout",
@@ -2880,9 +2885,10 @@
     "Students may guess, copy a procedure, or be right for the wrong reason."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/micro-decisions.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/micro-decisions.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/micro-decisions.mp3"
  },
  {
   "id": "strategies-vs-principles",
@@ -3466,9 +3472,10 @@
     "For simple material, such as single terms and basic facts, where it also saves time."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/overt-vs-covert-retrieval.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/overt-vs-covert-retrieval.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/overt-vs-covert-retrieval.mp3"
  },
  {
   "id": "feedback-as-detective-work",
@@ -4078,8 +4085,9 @@
     "Offloading keeps the student as the thinker. Outsourcing hands the thinking to something else."
    ]
   ],
-  "audio": false,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-generation-effect.jpg"
+  "audio": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-generation-effect.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/the-generation-effect.mp3"
  },
  {
   "id": "the-visualiser-the-complete-guide",
@@ -4884,9 +4892,10 @@
     "A deliberate instructional decision. If nothing in the teaching shifts, it was only a check."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/formative-action-loops.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/formative-action-loops.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/formative-action-loops.mp3"
  },
  {
   "id": "explaining-with-precision",
@@ -6065,9 +6074,10 @@
     "Let them rehearse their thinking in paired talk before sharing it."
    ]
   ],
-  "audio": false,
+  "audio": true,
   "branded": true,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/making-participation-safe.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/making-participation-safe.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/making-participation-safe.mp3"
  },
  {
   "id": "retrieval-practice",
