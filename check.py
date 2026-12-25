@@ -22,7 +22,7 @@ for e in E:
     if e.get('audio') and (e.get('audioUrl') != f'{BASE}audio/{k}.mp3' or not os.path.isfile(f'v1/audio/{k}.mp3')): bad.append(f'{k}: audio')
     if not e.get('audio') and 'audioUrl' in e: bad.append(f'{k}: audioUrl without audio')
     if e.get('off') and e.get('pop'): bad.append(f'{k}: hidden but popular')
-if sorted(e['pop'] for e in E if e.get('pop')) != [1, 2, 3, 4, 5, 6]: bad.append('Popular should be 1 to 6')
+if sorted(e['pop'] for e in E if e.get('pop')) != list(range(1, 11)): bad.append('Popular should be 1 to 10')
 if len(sys.argv) > 1:
     new = {e['id']: e for e in E}
     for o in json.load(open(sys.argv[1], encoding='utf-8')):

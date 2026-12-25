@@ -610,7 +610,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/do-now.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/do-now.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/do-now.mp3",
+  "pop": 2
  },
  {
   "id": "teaching-for-attention",
@@ -1695,7 +1696,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/dual-coding.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/dual-coding.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/dual-coding.mp3",
+  "pop": 10
  },
  {
   "id": "successive-relearning",
@@ -2134,9 +2136,9 @@
   ],
   "audio": true,
   "branded": true,
-  "pop": 5,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/classroom-layout.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/classroom-layout.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/classroom-layout.mp3",
+  "pop": 7
  },
  {
   "id": "start-strong",
@@ -3364,9 +3366,9 @@
   ],
   "audio": true,
   "branded": true,
-  "pop": 2,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/mini-whiteboards-revisited.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/mini-whiteboards-revisited.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/mini-whiteboards-revisited.mp3",
+  "pop": 1
  },
  {
   "id": "overt-vs-covert-retrieval",
@@ -4232,7 +4234,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-visualiser-the-complete-guide.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/the-visualiser-the-complete-guide.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/the-visualiser-the-complete-guide.mp3",
+  "pop": 9
  },
  {
   "id": "non-examples",
@@ -5229,7 +5232,6 @@
   ],
   "audio": true,
   "branded": true,
-  "pop": 6,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/habits-of-attention.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/habits-of-attention.mp3"
  },
@@ -5386,9 +5388,9 @@
    ]
   ],
   "audio": true,
-  "pop": 4,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/adaptive-teaching.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/adaptive-teaching.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/adaptive-teaching.mp3",
+  "pop": 5
  },
  {
   "id": "process-questions",
@@ -5725,9 +5727,9 @@
   ],
   "audio": true,
   "branded": true,
-  "pop": 1,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/solid-entry-routines.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/solid-entry-routines.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/solid-entry-routines.mp3",
+  "pop": 3
  },
  {
   "id": "the-simple-model-of-the-mind",
@@ -6244,9 +6246,9 @@
   ],
   "audio": true,
   "branded": true,
-  "pop": 3,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/retrieval-practice.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/retrieval-practice.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/retrieval-practice.mp3",
+  "pop": 4
  },
  {
   "id": "worked-examples",
@@ -6489,7 +6491,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/think-pair-share.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/think-pair-share.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/think-pair-share.mp3",
+  "pop": 6
  },
  {
   "id": "circulation-actionable-feedback",
@@ -6922,7 +6925,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/cold-calling.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/cold-calling.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/cold-calling.mp3",
+  "pop": 8
  },
  {
   "id": "inclusive-communication",
