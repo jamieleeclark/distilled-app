@@ -775,6 +775,611 @@
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/teaching-for-attention.mp3"
  },
  {
+  "id": "transient-information",
+  "t": "Transient Information",
+  "d": "2026-11-05",
+  "tags": [
+   "Cognitive load",
+   "Explaining"
+  ],
+  "idea": "Speech disappears as soon as it is said, so make the important things stay where students can see them.",
+  "what": [
+   "Transient information is information that disappears before students have finished processing it. The most common example is speech: once we’ve said something, it's instantly gone, unless students hold it in their working memory. Videos, animations, PowerPoint slides that move on and board work that gets rubbed are all fleeting and work in the same way.",
+   "In everyday life, this rarely presents a problem. We follow conversations, stories and films with relative ease. In the classroom, however, it becomes more challenging because students must hold earlier information in mind to make sense of what comes next."
+  ],
+  "IS": [
+   [
+    "About What Disappears",
+    "Speech, videos, animations, slides that move on and board work that gets rubbed out."
+   ],
+   [
+    "Worst With Complex Content",
+    "It matters most when students must hold one part in mind to understand the next."
+   ],
+   [
+    "Relative to What Students Know",
+    "Something long for a novice may be easy for a class that knows the topic well."
+   ],
+   [
+    "Fixed by Making Things Stay",
+    "Write it down, break it up, and leave it where students can see it."
+   ]
+  ],
+  "NOT": [
+   [
+    "A Ban on Teacher Talk",
+    "Short spoken explanations alongside a diagram often work better than written ones (the <i>modality effect</i>). Length and complexity are the problem."
+   ],
+   [
+    "About Every Conversation",
+    "Everyday talk, stories and familiar content are easy to follow, even when they’re long."
+   ],
+   [
+    "An Argument Against Video",
+    "Short clips can teach movements and procedures better than still pictures."
+   ],
+   [
+    "Solved by Slowing Down",
+    "In the research, shortening what was said mattered more than giving extra time."
+   ]
+  ],
+  "why": [
+   [
+    "",
+    "One study shows the transient information problem clearly. Year 6 students learned to read temperature graphs from a slideshow, with the explanations either spoken or written beside the graph. When the explanations came in short statements, the spoken version won. When the same content came in long statements, the result flipped: students who read it scored 43%, and students who heard it scored 23%. The content was identical, it was only the length that changed."
+   ],
+   [
+    "",
+    "Videos follow a similar pattern. When Year 5 students learned to make an origami model, short video clips were more effective than still pictures. However, when the same demonstration was presented as one continuous video, that advantage disappeared."
+   ],
+   [
+    "",
+    "When students need to hold several pieces of information in mind at once, anything we communicate only verbally places additional demands on their limited working memory."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Write Down What Students Must Keep",
+    "p": "Turn instructions that disappear into something students can look back at.",
+    "x": [
+     "If students will need it after you stop talking, put it on the board, handout or slide and leave it there. That includes multi-step instructions, formulae, key terms and page numbers."
+    ],
+    "e": [
+     "Year 3: <i>\"Your three steps are on the board. Check them before you put your hand up.\"</i>"
+    ]
+   },
+   {
+    "t": "Say One Step at a Time",
+    "p": "Keep each spoken chunk small enough to hold.",
+    "x": [
+     "Short spoken explanations work well while students look at a diagram. Split long sentences and pause after each one. In the research, “short” often meant a sentence of around ten words."
+    ],
+    "e": [
+     "Year 8 Maths: <i>\"Find 35 degrees on the temperature axis.\"</i> (pause) <i>\"Now follow across to the dot.\"</i>"
+    ]
+   },
+   {
+    "t": "Leave Every Step Visible",
+    "p": "Stop earlier steps disappearing as you add new ones.",
+    "x": [
+     "When you model a process, redraw each step beside the last rather than writing over it. Oliver Caviglioli illustrates this with Fred Jones's approach to long division: one step at a time, a picture for every step."
+    ],
+    "e": [
+     "Year 5 Maths: <i>\"Step one stays here. I'm drawing step two next to it, so you can see both.\"</i>"
+    ]
+   },
+   {
+    "t": "Chop Videos Into Short Clips",
+    "p": "Give students time to process before new information arrives.",
+    "x": [
+     "Pause after each step or key idea and give students a quick task before you press play again. A long, uninterrupted clip loses much of its advantage."
+    ],
+    "e": [
+     "Year 10 Science: <i>\"Pause. On your whiteboards: what has the reaction just produced?\"</i>"
+    ]
+   },
+   {
+    "t": "Tell Students to Go Back",
+    "p": "Make sure students actually use the written version.",
+    "x": [
+     "Writing things down only helps if students return to it. Prompt them to re-read before they start, and again when they get stuck."
+    ],
+    "e": [
+     "Year 12 English: <i>\"Before you write a word, re-read the question on the slide and underline the command word.\"</i>"
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Wong et al. (2012)",
+    "Cognitive Load Theory, the Transient Information Effect and E-Learning",
+    "Learning and Instruction, 22(6), 449–457",
+    "https://doi.org/10.1016/j.learninstruc.2012.05.004"
+   ],
+   [
+    "Leahy & Sweller (2011)",
+    "Cognitive Load Theory, Modality of Presentation and the Transient Information Effect",
+    "Applied Cognitive Psychology, 25(6), 943–951",
+    "https://doi.org/10.1002/acp.1787"
+   ],
+   [
+    "Singh, Marcus & Ayres (2012)",
+    "The Transient Information Effect: Investigating the Impact of Segmentation on Spoken and Written Text",
+    "Applied Cognitive Psychology, 26(6), 848–853",
+    "https://doi.org/10.1002/acp.2885"
+   ]
+  ],
+  "sub": "How to Reduce the Cognitive Burden of Fleeting Information",
+  "q": [
+   [
+    "What makes information transient?",
+    "It disappears before students have finished processing it, as speech, videos and rubbed-out board work do."
+   ],
+   [
+    "When is a written explanation better than a spoken one?",
+    "When it is long and complex, because students can go back and re-read it."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/transient-information.jpg"
+ },
+ {
+  "id": "the-redundancy-effect",
+  "t": "The Redundancy Effect",
+  "d": "2026-10-29",
+  "tags": [
+   "Cognitive load",
+   "Explaining"
+  ],
+  "idea": "Keep the clearest version and cut the repeat, because extra information still takes up working memory.",
+  "what": [
+   "The redundancy effect is what happens when students are given information they don't need. Most often, that's the same information twice: words on a slide that we also say aloud, or a paragraph that describes a diagram students could already understand. Their working memory still has to process the extra version, and to check it against the first, so there's less left for learning."
+  ],
+  "IS": [
+   [
+    "About What Students Already Have",
+    "Information is redundant when students can understand without it."
+   ],
+   [
+    "The Other Half of Split Attention",
+    "Both sources needed: put them together. One is enough: cut the other."
+   ],
+   [
+    "A Hidden Cost",
+    "Students can't simply ignore the extra version, so it takes up working memory."
+   ],
+   [
+    "Usually Fixed by Deleting",
+    "The quickest improvement to many slides is taking something off."
+   ]
+  ],
+  "NOT": [
+   [
+    "Only About Clutter",
+    "Useful-looking information can be redundant too, like a clear explanation of a diagram that was already clear."
+   ],
+   [
+    "A Ban on Reading Aloud",
+    "Reading along helps students who are still learning to decode, and anyone meeting new vocabulary."
+   ],
+   [
+    "The Same for Every Student",
+    "An explanation one student needs may be redundant for the student next to them."
+   ],
+   [
+    "About Revisiting Ideas",
+    "Coming back to content next lesson is review. Redundancy is saying the same thing twice at the same moment."
+   ]
+  ],
+  "why": [
+   [
+    "",
+    "In one of the first studies on this, 30 Year 9 students learned how blood flows around the heart, lungs and body. Some studied a clear, labelled diagram on its own. Others studied the same diagram with a short explanation that described what it already showed, either underneath it or written onto it. The students with the diagram alone learned more, in far less time."
+   ],
+   [
+    "",
+    "When we read out text that students are also reading, they're trying to follow two versions of the same words at slightly different speeds."
+   ],
+   [
+    "",
+    "So the real question is whether students need both versions at the same moment. Usually they don't, and the fix is simple: say it or show it, or do one and then the other."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Ask \"Does It Make Sense Alone?\"",
+    "p": "Spot the repeats before the lesson.",
+    "x": [
+     "Look at each slide or worksheet and ask the question about every caption, label, paragraph and image. If students could understand the page without it, it's a candidate for cutting."
+    ],
+    "e": [
+     "Year 8 Science: <i>\"The heart diagram is clearly labelled and shows the flow with arrows. The paragraph underneath just says it again, so it goes.\"</i>"
+    ]
+   },
+   {
+    "t": "Keep the Clearest Version",
+    "p": "Give students one good source instead of two weaker ones.",
+    "x": [
+     "When two sources say the same thing, choose the one students will understand fastest. For processes, sequences and structures, that's often the diagram."
+    ],
+    "e": [
+     "Year 10 Geography: <i>\"I'll keep the flow diagram of the water cycle and delete the text box that describes each stage.\"</i>"
+    ]
+   },
+   {
+    "t": "Read First, Then Explain",
+    "p": "Separate reading and listening in time.",
+    "x": [
+     "If students need to read something, give them time to read it in silence before you talk about it. Do one, then the other."
+    ],
+    "e": [
+     "Year 9 History: <i>\"Read the source in silence. You've got ninety seconds. Then I'll talk you through it.\"</i>"
+    ]
+   },
+   {
+    "t": "Put Key Words on the Slide, Not Your Script",
+    "p": "Let the slide support your explanation without repeating it.",
+    "x": [
+     "If you're going to explain it aloud, keep the slide to a diagram and a few key words. Your explanation does the rest."
+    ],
+    "e": [
+     "Year 11 Biology: <i>Slide shows \"osmosis\", \"partially permeable membrane\" and a labelled diagram. \"Watch the arrows while I explain what's happening.\"</i>"
+    ]
+   },
+   {
+    "t": "Decide What Reading Aloud Is For",
+    "p": "Read along when it helps, and avoid it when it doesn't.",
+    "x": [
+     "Reading along helps students who are still learning to decode, and with new vocabulary. For fluent readers working on a hard text, read it aloud first, then let them read it themselves."
+    ],
+    "e": [
+     "Year 7 English: <i>\"First, just listen while I read the opening. Then you'll read it again on your own and underline one image.\"</i>"
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Chandler & Sweller (1991)",
+    "Cognitive Load Theory and the Format of Instruction",
+    "Cognition and Instruction, 8(4), 293–332",
+    "https://doi.org/10.1207/s1532690xci0804_2"
+   ],
+   [
+    "Adesope & Nesbit (2012)",
+    "Verbal Redundancy in Multimedia Learning Environments: A Meta-Analysis",
+    "Journal of Educational Psychology, 104(1), 250–263",
+    "https://doi.org/10.1037/a0026147"
+   ],
+   [
+    "Sweller, Ayres & Kalyuga (2011)",
+    "Cognitive Load Theory",
+    "Springer",
+    "https://doi.org/10.1007/978-1-4419-8126-4"
+   ]
+  ],
+  "sub": "How to Cut What Students Don’t Need",
+  "q": [
+   [
+    "What one question tells you whether information is redundant?",
+    "Can students understand this on its own? If so, the second source is redundant."
+   ],
+   [
+    "When does reading aloud along with students help?",
+    "When they are still learning to decode, or meeting new vocabulary."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-redundancy-effect.jpg"
+ },
+ {
+  "id": "the-split-attention-effect",
+  "t": "The Split-Attention Effect",
+  "d": "2026-10-22",
+  "tags": [
+   "Cognitive load",
+   "Planning"
+  ],
+  "idea": "Put information that belongs together in one place, so students think instead of searching.",
+  "what": [
+   "Split attention happens when students have to combine two or more sources of information that have been separated, either in space or in time. The sources need to be combined to understand the material, so students must hold information from one in working memory while they search the other for its match.",
+   "<b>The <i>split-attention effect</i> is the finding that students learn more when those sources are physically joined together, or presented at the same moment.</b>"
+  ],
+  "IS": [
+   [
+    "About Search",
+    "The cost comes from looking back and forth to match one source to the other."
+   ],
+   [
+    "Spatial or Temporal",
+    "Sources can be separated on the page or across time."
+   ],
+   [
+    "Strongest With Complex Content",
+    "It matters most when the content has many parts that depend on each other."
+   ],
+   [
+    "Mostly Fixable Before the Lesson",
+    "A few minutes spent rearranging a slide or worksheet can save students a lot of wasted effort."
+   ]
+  ],
+  "NOT": [
+   [
+    "About Distraction",
+    "Split attention is not about distraction - it happens inside the task, when two things students need are in different places."
+   ],
+   [
+    "A Reason to Add Labels to Everything",
+    "If one source makes sense on its own, the other isn't needed. Cut it, rather than integrate it."
+   ],
+   [
+    "Only About Words and Pictures",
+    "Two texts, two tables, or a sheet of instructions and a piece of equipment can split attention too."
+   ],
+   [
+    "The Same for Every Student",
+    "What helps a novice can get in the way of a student who already knows the content well."
+   ]
+  ],
+  "why": [
+   [
+    "",
+    "Separating two sources forces students to hold elements from one while they search the other, which adds to what working memory is juggling at once."
+   ],
+   [
+    "",
+    "A meta-analysis of 50 studies found a large overall benefit from integrating separate sources of information. The benefit was smaller for simple material and larger as the content became more complex."
+   ],
+   [
+    "",
+    "What students already know matters too. In one study, placing definitions of key words directly within a passage helped Year 5 students and less confident English learners understand what they were reading. But for adults and more confident English learners, the same approach made comprehension worse."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Spot the Look-Away Moments",
+    "p": "Find where students must hold one source in mind while searching another.",
+    "x": [
+     "Walk through the task as a student would. Each time their eyes must move between two sources that need to be connected, mark it. If one source simply repeats information students can already understand without it, consider removing it instead."
+    ],
+    "e": [
+     "Year 9 Geography: <i>\"Map on the slide, key on the handout, questions in the textbook. That's three places for one task, so I'll put them on one page.\"</i>"
+    ]
+   },
+   {
+    "t": "Put the Words Where the Eyes Are",
+    "p": "Remove the search by placing text beside what it describes.",
+    "x": [
+     "Write labels and solution steps onto the diagram. Put a source and its questions on the same page. Annotate the extract itself, rather than in a box underneath… There's a limit: pack too many labels into a diagram and it becomes hard to read, so number the parts instead."
+    ],
+    "e": [
+     "Year 8 Maths: <i>\"Each step of the working sits next to the angle it's about, so you never have to look away from the diagram.\"</i>"
+    ]
+   },
+   {
+    "t": "Say It While They See It",
+    "p": "Line up your explanation and the visual in time.",
+    "x": [
+     "Keep the diagram up while you explain it, and point to each part as you name it. Explain in short chunks, each matched to what's on screen, rather than a long explanation followed by the picture."
+    ],
+    "e": [
+     "Year 10 Biology: <i>\"Eyes on the left ventricle, here. As I trace where the blood goes, follow my pen on the visualiser.\"</i>"
+    ]
+   },
+   {
+    "t": "Link What You Can't Move",
+    "p": "When the layout is fixed, make the matching quick.",
+    "x": [
+     "Textbooks, past papers and equipment can't always be redesigned. When you can't bring related information together, make the connections obvious. Segment the text and use matching numbers or labels to show students what goes with what — an approach that can work as well as fully integrating the sources."
+    ],
+    "e": [
+     "Year 11 English: <i>\"Each colour in my notes matches a colour in the extract. Find the yellow line, then read the yellow note.\"</i>"
+    ]
+   },
+   {
+    "t": "Teach Students to Join It Up",
+    "p": "Give students a habit they can use on any split material.",
+    "x": [
+     "Show students how to join split material up themselves: number each chunk of text, put the same number on the part of the diagram it describes, and draw a line between them. Trainee teachers taught to do this performed better on transfer questions than those left with the split version, and were able to apply the approach to new material."
+    ],
+    "e": [
+     "Year 10 Physics: <i>\"Before you start, number each paragraph and put the same number on the part of the diagram it describes. Then draw a line between them.\"</i>"
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Tarmizi & Sweller (1988)",
+    "Guidance During Mathematical Problem Solving",
+    "Journal of Educational Psychology, 80(4), 424–436",
+    "https://doi.org/10.1037/0022-0663.80.4.424"
+   ],
+   [
+    "Ginns (2006)",
+    "Integrating Information: A Meta-Analysis of the Spatial Contiguity and Temporal Contiguity Effects",
+    "Learning and Instruction, 16(6), 511–525",
+    "https://doi.org/10.1016/j.learninstruc.2006.10.001"
+   ],
+   [
+    "Yeung, Jin & Sweller (1998)",
+    "Cognitive Load and Learner Expertise: Split-Attention and Redundancy Effects in Reading with Explanatory Notes",
+    "Contemporary Educational Psychology, 23(1), 1–21",
+    "https://doi.org/10.1006/ceps.1997.0951"
+   ],
+   [
+    "Sweller, Ayres & Kalyuga (2011)",
+    "Cognitive Load Theory",
+    "Springer",
+    "https://doi.org/10.1007/978-1-4419-8126-4"
+   ]
+  ],
+  "sub": "Why Looking in Two Places Impacts Learning",
+  "q": [
+   [
+    "What are the two forms of split attention?",
+    "Spatial, when sources are in different places, and temporal, when they arrive at different times."
+   ],
+   [
+    "When is split attention most likely to hinder learning?",
+    "When prior knowledge is limited, the material is complex, and students must connect separate sources to understand it."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-split-attention-effect.jpg"
+ },
+ {
+  "id": "element-interactivity",
+  "t": "Element Interactivity",
+  "d": "2026-10-15",
+  "tags": [
+   "Cognitive load",
+   "Planning"
+  ],
+  "idea": "Content is hardest when its parts depend on each other, so secure the parts before students combine them.",
+  "what": [
+   "Element interactivity describes how much the pieces of information in a task depend on one another. When they interact, students must process them simultaneously in working memory to make sense of the task.",
+   "Some content can be learned one piece at a time. For example, a student can learn that Cu is the symbol for copper without knowing that Fe is the symbol for iron. Each element stands alone, so element interactivity is low."
+  ],
+  "IS": [
+   [
+    "About Connections",
+    "The load comes from how many parts depend on each other."
+   ],
+   [
+    "Relative to Prior Knowledge",
+    "Secure knowledge turns many parts into one familiar pattern."
+   ],
+   [
+    "A Planning Lens",
+    "It shows you where a lesson will be hardest before you teach it."
+   ],
+   [
+    "The Reason Sequence Matters",
+    "It helps you decide whether to explain first or let students try first."
+   ]
+  ],
+  "NOT": [
+   [
+    "The Same as Difficulty",
+    "A long vocabulary list is hard work, but each word can be learned on its own."
+   ],
+   [
+    "The Same for Every Student",
+    "What overloads a novice can be easy for an expert."
+   ],
+   [
+    "A Reason to Avoid Complex Content",
+    "The relationships are usually what we most want students to learn, so we plan for them."
+   ],
+   [
+    "Something You Need to Count",
+    "A quick judgement is enough: can this be learned piece by piece, or only as a whole?"
+   ]
+  ],
+  "why": [
+   [
+    "",
+    "Element interactivity explains why the same lesson can land with one class and fall flat with the next. It also offers a clearer way to think about one of teaching’s oldest debates: should we explain first, or let students try first?"
+   ],
+   [
+    "",
+    "When the content was made more complex, students who received explicit instruction before problem-solving outperformed those who tried the problems first, on both similar and transfer problems."
+   ],
+   [
+    "",
+    "This is also why difficulty can mislead us. We tend to slow down for topics that feel big and rush the ones that look small. But a short task with tightly connected parts can ask far more of working memory than a long list of separate facts."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Separate the Parts From the Connections",
+    "p": "Find out which parts of the content can be learned alone and which only make sense together.",
+    "x": [
+     "List what students need for the task. Mark the items that stand alone, like terms, symbols and facts. Then mark the moments where several of them must be combined. Those moments are where the load builds."
+    ],
+    "e": [
+     "Year 10 English: <i>\"Simile, imagery and connotation are each one term. Explaining how two images build Lady Macbeth's guilt means combining all of them with the context. That's where I'll slow down.\"</i>"
+    ]
+   },
+   {
+    "t": "Check What’s Already Secure",
+    "p": "Prior knowledge decides how many parts students are really juggling.",
+    "x": [
+     "Before teaching, check the parts the task depends on. A quick test: show a formula, diagram or step for a few seconds, take it away, and ask students to reproduce it. Those who can are already treating it as one familiar chunk."
+    ],
+    "e": [
+     "Year 9 Maths: <i>\"I'll show this formula for five seconds. Now boards down, and write it from memory.\"</i>"
+    ]
+   },
+   {
+    "t": "Pre-Teach the Parts on Their Own",
+    "p": "Make each part familiar before students have to combine them.",
+    "x": [
+     "Teach and retrieve the terms, symbols or steps separately first. When students meet the full task, each part is already secure and working memory is free for the connections. Researchers call this pre-training."
+    ],
+    "e": [
+     "Year 8 Science: <i>\"Before we calculate density, tell me what mass means, what volume means and the unit for each. Whiteboards up.\"</i>"
+    ]
+   },
+   {
+    "t": "Model the Whole Before They Try It",
+    "p": "When the parts depend on each other, novices learn more from seeing the whole worked through.",
+    "x": [
+     "Show a complete worked example and narrate how the parts connect. Then give a similar task with your example still visible."
+    ],
+    "e": [
+     "Year 11 History: <i>\"Watch how I link the economic cause to the political one. Then you'll do the same with the social cause, with my paragraph still on the board.\"</i>"
+    ]
+   },
+   {
+    "t": "Hand Over as Knowledge Grows",
+    "p": "Once the parts are secure, the same content asks less of working memory.",
+    "x": [
+     "When most of the class shows the parts are secure, let students attempt problems or investigations before you explain. If they're still using those problems to work out what to do, they aren't ready yet, so go back to worked examples."
+    ],
+    "e": [
+     "Year 9 Science: <i>\"You know how to calculate density. Before I show you anything, predict which of these objects will float, and explain why.\"</i>"
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Ashman, Kalyuga & Sweller (2020)",
+    "Problem-Solving or Explicit Instruction: Which Should Go First When Element Interactivity Is High?",
+    "Educational Psychology Review, 32(1), 229–247",
+    "https://doi.org/10.1007/s10648-019-09500-5"
+   ],
+   [
+    "Zhang & Sweller (2024)",
+    "Instructional Sequences in Science Teaching: Considering Element Interactivity When Sequencing Inquiry-Based Investigation Activities and Explicit Instruction",
+    "European Journal of Psychology of Education, 39(4), 3791–3801",
+    "https://doi.org/10.1007/s10212-024-00799-5"
+   ],
+   [
+    "Sweller, Ayres & Kalyuga (2011)",
+    "Cognitive Load Theory",
+    "Springer",
+    "https://doi.org/10.1007/978-1-4419-8126-4"
+   ]
+  ],
+  "sub": "Why Some Content Is Harder Than It Looks",
+  "q": [
+   [
+    "Why is a long vocabulary list low in element interactivity?",
+    "Each word can be learned on its own, so it is hard work but puts little strain on working memory."
+   ],
+   [
+    "When should students try first, before you explain?",
+    "Once the parts are secure, because the same content then asks less of working memory."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/element-interactivity.jpg"
+ },
+ {
   "id": "cognitive-load-theory",
   "t": "Cognitive Load Theory",
   "d": "2026-10-08",
@@ -1226,6 +1831,144 @@
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/successive-relearning.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/successive-relearning.mp3"
+ },
+ {
+  "id": "attention-residue",
+  "t": "Attention Residue",
+  "d": "2026-09-03",
+  "tags": [
+   "Attention",
+   "Routines"
+  ],
+  "idea": "A change of task doesn’t guarantee a change of attention, so give students a clear end before the next start.",
+  "what": [
+   "Attention residue is a term coined by Sophie Leroy, a researcher at the University of Minnesota, in her 2009 paper <i>Why is it so hard to do my work? The challenge of attention residue when switching between work tasks</i>.",
+   "In other words: your student can physically stop Task A and start Task B while part of their attention is still running Task A in the background."
+  ],
+  "IS": [
+   [
+    "A residue of unfinished cognitive activity",
+    "Part of the mind stays occupied with Task A's goal and content after the person has moved to Task B."
+   ],
+   [
+    "Worse when Task A is left unfinished",
+    "An incomplete goal stays active and keeps attracting attention, even without any reminder of it in the room."
+   ],
+   [
+    "A measurable performance cost",
+    "Leroy detected it behaviourally, through faster recognition of words linked to the unfinished task, and tied it to weaker performance on the task that followed."
+   ],
+   [
+    "About cognitive activity that switching itself doesn't clear",
+    "Moving rooms, closing a book or opening a new file does not automatically end the thinking tied to what came before."
+   ]
+  ],
+  "NOT": [
+   [
+    "Simple inattention",
+    "A student still thinking about the last task isn't ignoring you. Part of their attention genuinely hasn't caught up yet."
+   ],
+   [
+    "Solved just by finishing on time",
+    "In Leroy's data, completing a task under low time pressure still left meaningful residue. It was finishing under a felt deadline, not finishing itself, that mattered — which is the distinction the countdown-plus-closure sequence below is built around."
+   ],
+   [
+    "The same as rumination",
+    "Rumination is repetitive, self-focused thought usually tied to failure or distress. Attention residue can follow an ordinary, unremarkable task that simply wasn't finished."
+   ]
+  ],
+  "why": [
+   [
+    "",
+    "People who hadn't finished Task A responded faster to words linked to it, meaning it was still occupying their attention well into Task B."
+   ],
+   [
+    "",
+    "Participants who completed Task A but had done so at their own pace still carried residue into the next task. What made the difference was finishing <b>under time pressure</b>."
+   ],
+   [
+    "",
+    "For teachers, the takeaway isn't just \"add a timer.\" It's a bit narrower and more useful than that: <b>a task doesn't end for a student's attention just because you've announced it's over.</b> Closure has to be experienced, not just declared, and Leroy's studies suggest that experience is shaped by how the task ends, not simply by whether it does or not."
+   ],
+   [
+    "",
+    "Leroy's research is about task switching in a lab, not classrooms, so treat what follows as a plausible extrapolation from the mechanism above, not a re-statement of her findings."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Set the Time",
+    "p": "Tell students how long they have before they begin.",
+    "x": [
+     "An open-ended task gives working memory no natural point to aim for. Naming the time budget upfront gives students a boundary to work towards from the first minute, not just a surprise at the end."
+    ],
+    "e": [
+     "<i>\"You've got eight minutes for this. Go.\"</i>"
+    ]
+   },
+   {
+    "t": "Make Time Visible",
+    "p": "Use a timer or countdown where helpful.",
+    "x": [
+     "A time boundary students can't see is one only the teacher is tracking. A visible timer keeps the endpoint in view without you having to keep announcing it."
+    ],
+    "e": [
+     "[Timer projected on the board] <i>\"Watch the clock. That's your eight minutes.\"</i>"
+    ]
+   },
+   {
+    "t": "Cue Time Remaining",
+    "p": "Give brief warnings as the endpoint approaches.",
+    "x": [
+     "An unannounced \"stop\" catches attention mid-task, which is exactly the unfinished state Leroy's data associates with residue. Staged warnings give students time to start wrapping up before the switch."
+    ],
+    "e": [
+     "<i>\"Three minutes left.\"</i> → <i>\"One minute. Finish the idea you're working on.\"</i>"
+    ]
+   },
+   {
+    "t": "Allow for Closure",
+    "p": "Give a concrete, reachable point to finish, while the urgency from the countdown is still live.",
+    "x": [
+     "This only works paired with the step above. Finishing on its own, at a comfortable pace, is the version Leroy's data shows doesn't clear residue. A small, definite \"last move,\" reached while time is genuinely tight, is closer to her high-pressure completion condition than to an unhurried finish."
+    ],
+    "e": [
+     "<i>\"Finish the sentence you're writing.\"</i>"
+    ]
+   },
+   {
+    "t": "Signal the Shift",
+    "p": "Cue explicitly when attention should move to the next task.",
+    "x": [
+     "Cognitive closure is a subjective experience, not just an external fact. A clear, explicit signal gives every student the same cue to let go of Task A and gives attention a specific new target, rather than leaving the boundary implicit."
+    ],
+    "e": [
+     "<i>\"Pens down. We're moving to Question 4 now.\"</i>"
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Leroy (2009)",
+    "Why Is It So Hard to Do My Work? The Challenge of Attention Residue When Switching Between Work Tasks",
+    "Organizational Behavior and Human Decision Processes, 109(2), 168–181",
+    "https://doi.org/10.1016/j.obhdp.2009.04.002"
+   ]
+  ],
+  "sub": "How to Reduce the Mental Spillover Between Tasks",
+  "q": [
+   [
+    "What is attention residue?",
+    "Part of a student’s attention is still on the last task after they have moved to the next one."
+   ],
+   [
+    "Why isn’t announcing the end of a task enough?",
+    "Closure has to be experienced, not just declared."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/attention-residue.jpg"
  },
  {
   "id": "classroom-layout",
@@ -1996,6 +2739,152 @@
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/fading-support.mp3"
  },
  {
+  "id": "micro-decisions",
+  "t": "Micro-Decisions",
+  "d": "2026-07-23",
+  "tags": [
+   "Checking understanding"
+  ],
+  "idea": "Read what is happening in the room accurately before you decide what to do next.",
+  "what": [
+   "A micro-decision is the in-the-moment judgement at the heart of responsive teaching. It is the decision to ask one more question instead of moving on, to slow the pace rather than push through the lesson plan, or to revisit an explanation instead of assuming understanding. Every micro-decision begins with what the teacher notices, how they interpret it, and how they choose to respond."
+  ],
+  "IS": [
+   [
+    "Constant",
+    "They occur throughout a lesson whenever a teacher notices, interprets and responds"
+   ],
+   [
+    "Shaped by the teacher’s mental model",
+    "What a teacher believes is happening influences what they do next"
+   ],
+   [
+    "Developable",
+    "Noticing, interpretation and response can all improve through deliberate practice"
+   ],
+   [
+    "Central to responsive teaching",
+    "They are the point at which evidence from the classroom becomes instructional action"
+   ],
+   [
+    "Important for equity",
+    "Whose signals are noticed, interpreted and acted upon quietly shapes who receives attention and support"
+   ]
+  ],
+  "NOT": [
+   [
+    "A matter of natural talent",
+    "“some teachers just have it” mistakes a developable professional skill for a fixed trait"
+   ],
+   [
+    "Simply about reacting faster",
+    "Speed matters less than accurately interpreting the evidence"
+   ],
+   [
+    "Only a new-teacher problem",
+    "Experienced teachers can also become overly committed to a plan or act on an inaccurate reading of the room"
+   ],
+   [
+    "Limited to behaviour management",
+    "Micro-decisions shape questioning, explanation, feedback, pacing, participation and relationships"
+   ]
+  ],
+  "why": [
+   [
+    "",
+    "Teaching involves more than delivering a lesson plan, enacting strategies or ploughing through a set of PowerPoint slides. It involves continually comparing what you expected to happen with the evidence emerging from students, then deciding whether to continue as planned, adapt your approach or change direction altogether."
+   ],
+   [
+    "",
+    "Expert teachers were more likely to interpret classroom events in relation to student learning and adjust their plans accordingly. Novice teachers, by contrast, tended to focus more narrowly on delivering what they had prepared—sticking to the script."
+   ],
+   [
+    "",
+    "A student who answers correctly today may still hold misconceptions that only become visible days or weeks later. The teacher's in-the-moment reading of the classroom provides the first opportunity to detect when apparent fluency is masking fragile understanding."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Probe or Move On?",
+    "p": "Decide whether the evidence is strong enough to continue or whether deeper questioning is needed.",
+    "x": [
+     "A correct answer doesn't always indicate secure understanding. Students may guess, imitate a procedure or arrive at the correct answer for the wrong reason."
+    ],
+    "e": [
+     "A student gives the correct answer to a maths problem. Instead of moving on, the teacher asks, <i>\"Talk me through how you got there.\"</i> The explanation reveals a method that only works by coincidence on this particular question."
+    ]
+   },
+   {
+    "t": "Where Is the Gap?",
+    "p": "Identify the source of the learning gap before deciding how to respond.",
+    "x": [
+     "Effective feedback depends on knowing where the difficulty actually sits — in the task, the process, or the student's self-regulation — not just on spotting the error."
+    ],
+    "e": [
+     "A student's essay conclusion doesn't follow from their evidence. Rather than writing <i>\"This doesn't work,\"</i> the teacher redirects to the process: <i>\"Check whether paragraph three actually supports this claim.\"</i>"
+    ]
+   },
+   {
+    "t": "Stay the Course or Pivot?",
+    "p": "Decide whether the lesson should continue as planned or adapt to the evidence emerging from the classroom.",
+    "x": [
+     "Responsive teaching means comparing what you expected against what students are actually showing you, and adjusting when the two no longer align."
+    ],
+    "e": [
+     "Midway through an explanation, several students appear disengaged. Rather than finishing it because it was planned, the teacher pauses to insert a quick mini-whiteboard check before deciding what to do next."
+    ]
+   },
+   {
+    "t": "Whose Thinking Is Missing?",
+    "p": "Decide whose understanding still needs to be made visible.",
+    "x": [
+     "Attention isn't distributed evenly — habits and assumptions can mean the same students' thinking gets noticed while others' stays invisible."
+    ],
+    "e": [
+     "During paired discussion, the teacher realises she has only heard from confident volunteers. Before moving on, she deliberately samples responses from students she has not yet heard from to build a more accurate picture of the class."
+    ]
+   },
+   {
+    "t": "Did It Land?",
+    "p": "Decide whether the response actually closed the gap it was meant to address.",
+    "x": [
+     "A micro-decision isn't finished the moment you act on it — assuming a response worked without checking lets the same misconception resurface unnoticed."
+    ],
+    "e": [
+     "After reteaching the sign-error step to the whole class, the teacher doesn't move straight to independent practice. She runs one more quick example on whiteboards to confirm the reteach actually landed before releasing students to work alone."
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Borko, Livingston & Shavelson (1990)",
+    "Teachers’ Thinking About Instruction",
+    "Remedial and Special Education, 11(6), 40–49",
+    "https://doi.org/10.1177/074193259001100609"
+   ],
+   [
+    "Westerman (1991)",
+    "Expert and Novice Teacher Decision Making",
+    "Journal of Teacher Education, 42(4), 292–305",
+    "https://doi.org/10.1177/002248719104200407"
+   ]
+  ],
+  "sub": "How Teachers Notice, Interpret and Respond in the Moment",
+  "q": [
+   [
+    "What are the four parts of the micro-decision cycle?",
+    "Notice, interpret, respond, then check."
+   ],
+   [
+    "Why isn’t a correct answer always enough to move on?",
+    "Students may guess, copy a procedure, or be right for the wrong reason."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/micro-decisions.jpg"
+ },
+ {
   "id": "strategies-vs-principles",
   "t": "Strategies vs Principles",
   "d": "2026-07-16",
@@ -2474,6 +3363,114 @@
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/mini-whiteboards-revisited.mp3"
  },
  {
+  "id": "overt-vs-covert-retrieval",
+  "t": "Overt vs Covert Retrieval",
+  "d": "2026-06-25",
+  "tags": [
+   "Retrieval",
+   "Memory"
+  ],
+  "idea": "When the material is complex, have students produce a full answer instead of only thinking it.",
+  "what": [
+   "<b>Overt Retrieval</b> is any retrieval attempt that requires a complete, articulated response. Writing it down, explaining it to a partner, saying it aloud, holding up a whiteboard. The answer has to be produced, not just felt.",
+   "<b>Covert Retrieval</b> is silent, mental recall. Thinking through the answer in your head without producing any visible response. It is what most students are doing when you ask them to think before you take answers."
+  ],
+  "IS": [],
+  "NOT": [],
+  "why": [
+   [
+    "",
+    "During overt retrieval, producing the first part pulls the next part forward."
+   ],
+   [
+    "",
+    "During covert retrieval, that mechanism disappears. Without the requirement to produce anything, students stop earlier than they should or because they're disengaged. This is because a partial recall feels complete."
+   ],
+   [
+    "",
+    "Across two experiments with 480 students, overt retrieval outperformed covert retrieval. The gap between overt and covert was largest exactly where the material was hardest."
+   ],
+   [
+    "",
+    "Covert retrieval takes less time. For simple material, the trade-off is worth it. Students retain just as much, in less time. The problem only appears when the material gets complex."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Identify the Retrieval Demand of Material",
+    "p": "Match the retrieval format to the complexity of what students are trying to recall.",
+    "x": [
+     "Ask yourself whether this material is a single unit of information, such as a term, a date, or a name, or whether it requires reconstructing multiple interconnected ideas. Single-unit material can tolerate covert retrieval. Multi-part material needs overt retrieval to ensure complete recall."
+    ],
+    "e": [
+     "A Year 9 History teacher identifies that recalling a key date is low-demand. Covert retrieval is fine. Recalling the causes of World War One, or explaining the significance of the Schlieffen Plan, is high-demand. Overt retrieval is needed."
+    ]
+   },
+   {
+    "t": "Build in a Written Response Before Taking Answers",
+    "p": "Ensure students attempt a complete retrieval rather than stopping at a feeling of knowing.",
+    "x": [
+     "Before cold calling, asking for hands, or taking choral responses, ask students to write or type their answer first. This is a structural change, not a content change."
+    ],
+    "e": [
+     "<i>\"Before I take any answers, write down everything you can remember about how natural selection works. Full sentences. You've got 90 seconds.\"</i> Then cold call. The written attempt forces a complete retrieval."
+    ]
+   },
+   {
+    "t": "Use Tools That Require a Produced Response",
+    "p": "Make complete retrieval the default rather than the exception, so students cannot substitute a feeling of knowing for actual recall.",
+    "x": [
+     "Whiteboards, exit tickets, written Do Nows, turn and talk, cold calling all require a produced response. Any of these structures make the retrieval overt. The specific tool matters less than the requirement to <i>generate</i> an answer."
+    ],
+    "e": [
+     "A Year 10 Science teacher ends an explanation of the water cycle with: <i>\"Whiteboards out. Draw and label the cycle from memory, every stage, every arrow. You've got two minutes.\"</i> Students must reconstruct, not just recognise."
+    ]
+   },
+   {
+    "t": "Teach Students to Check Part-by-Part",
+    "p": "Reduce the overconfidence that covert retrieval produces, so students develop an accurate sense of what they actually know rather than what they feel they know.",
+    "x": [
+     "Rivers et al. note that students consistently overestimate how much they have recalled during covert retrieval. Teaching students to compare their response against a model answer idea by idea, not just overall, significantly reduces this overconfidence."
+    ],
+    "e": [
+     "After a written retrieval attempt, display a model answer broken into four idea units. <i>\"Check yours against each part separately. Did you get idea 1? Idea 2? Mark each one.\"</i> A student who wrote three of four units knows exactly what to focus on next time."
+    ]
+   },
+   {
+    "t": "Reserve Covert Retrieval for Lower-Demand Material",
+    "p": "Use retrieval formats efficiently, so overt retrieval is reserved for where it matters most and covert retrieval is used where it is sufficient and saves time.",
+    "x": [
+     "Covert retrieval is more time-efficient and largely equivalent for simple material, including single terms, basic facts, and low-complexity associations. Reserving overt retrieval for complex material means it retains its impact without making every retrieval attempt time-consuming."
+    ],
+    "e": [
+     "A Year 7 French teacher asks students to think through vocabulary translations silently. Covert retrieval is efficient and sufficient for single words. For a grammar rule requiring multiple components, she switches to whiteboards."
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Rivers, Northern & Tauber (2025)",
+    "Does Retrieval Demand Moderate the Effectiveness of Covert Retrieval Practice? Comparing Covert and Overt Retrieval Practice for Learning Key Terms and Definitions",
+    "Educational Psychology Review, 37(3), 61",
+    "https://doi.org/10.1007/s10648-025-10040-4"
+   ]
+  ],
+  "sub": "Why The Format of Retrieval Matters As Much As The Act",
+  "q": [
+   [
+    "What is the difference between overt and covert retrieval?",
+    "Overt retrieval produces a complete response. Covert retrieval is silent recall in your head."
+   ],
+   [
+    "When is covert retrieval good enough?",
+    "For simple material, such as single terms and basic facts, where it also saves time."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/overt-vs-covert-retrieval.jpg"
+ },
+ {
   "id": "feedback-as-detective-work",
   "t": "Feedback as Detective Work",
   "d": "2026-06-18",
@@ -2936,6 +3933,153 @@
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/classroom-transitions.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/classroom-transitions.mp3"
+ },
+ {
+  "id": "the-generation-effect",
+  "t": "The Generation Effect",
+  "d": "2026-05-28",
+  "tags": [
+   "Memory",
+   "Retrieval"
+  ],
+  "idea": "Students remember what they produce better than what they read, so have them attempt it before you explain.",
+  "what": [
+   "When students generate an answer — retrieve a word, complete a sentence, solve a problem — they remember it significantly better than when they simply read the same information presented to them. This is the Generation Effect: the act of production is itself the act of learning."
+  ],
+  "IS": [
+   [
+    "A memory phenomenon",
+    "Self-generated information is encoded more deeply than received information"
+   ],
+   [
+    "Supported by decades of research",
+    "Replicated across 86 studies with a consistent effect"
+   ],
+   [
+    "Immediately relevant to AI use",
+    "The way most students use AI bypasses generation entirely"
+   ],
+   [
+    "Applicable across every subject",
+    "Wherever students are asked to think, the generation effect applies"
+   ]
+  ],
+  "NOT": [
+   [
+    "About making things harder for the sake of it",
+    "The struggle has to be the right kind — productive, relevant, and aimed at the right content"
+   ],
+   [
+    "An argument against explanation",
+    "Teachers should still explain clearly. The sequence matters: attempt first, explanation after"
+   ],
+   [
+    "A reason to avoid AI entirely",
+    "The issue is not AI itself. It is what AI is being asked to do"
+   ],
+   [
+    "The same as trial and error",
+    "Generation works because it forces retrieval and construction, not because failure is inherently valuable"
+   ]
+  ],
+  "why": [
+   [
+    "",
+    "The problem is that receiving information feels like learning. A student reads a clear explanation and thinks they understand it. They watch a fluent video and feel like they've got it. They ask an AI and read the answer back. None of these feel like failure — but none of them trigger the cognitive work that makes knowledge stick."
+   ],
+   [
+    "",
+    "A meta-analysis of 86 studies confirmed that self-generated information was remembered significantly better than information that was simply read."
+   ],
+   [
+    "Offloading",
+    "Using a diagram, writing notes, working through steps on paper — frees up working memory while keeping the student as the thinker."
+   ],
+   [
+    "Outsourcing",
+    "Asking AI to explain, summarise, write, or produce — transfers the thinking itself to an external agent."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Protect Generation Before Delivery",
+    "p": "Ensure students attempt before they receive.",
+    "x": [
+     "Slamecka &amp; Graf showed that the act of generating — even incorrectly — produces stronger memory than reading a correct answer. The struggle is not a precursor to learning. It is the learning."
+    ],
+    "e": [
+     "Before teaching photosynthesis, ask: <i>“How do you think plants make food if they cannot eat?”</i> Students sketch or explain their thinking first. Only then is the formal explanation introduced."
+    ]
+   },
+   {
+    "t": "Use Retrieval Before Re-exposure",
+    "p": "Make students generate before they receive information again.",
+    "x": [
+     "Bertsch et al’s meta-analysis of 86 studies confirmed that self-generated information is remembered significantly better than read information. The implication is not about handout format — it is about sequence. Before revisiting material, ask students to retrieve it first."
+    ],
+    "e": [
+     "Before handing back a practice essay, students first write everything they can remember about the success criteria and topic from memory. Only afterwards do they reread notes, teacher feedback, or model responses."
+    ]
+   },
+   {
+    "t": "Distinguish Offloading from Outsourcing",
+    "p": "Keep AI as a tool that supports thinking, not replaces it.",
+    "x": [
+     "Kirschner draws a hard line: offloading — notes, diagrams, working on paper — frees working memory while keeping the student as the thinker. Outsourcing — asking AI to explain or produce — transfers the thinking entirely. Design tasks accordingly."
+    ],
+    "e": [
+     "<b>Offloading:</b> students use a planning scaffold, formula sheet, or mind map while solving a problem themselves.",
+     "<b>Outsourcing:</b> students ask AI to <i>“write my explanation of the water cycle”</i> and submit ideas they never generated."
+    ]
+   },
+   {
+    "t": "Make Note-Taking a Generative Act",
+    "p": "Ensure the process of constructing notes is not bypassed.",
+    "x": [
+     "Hendrick argues that deep note-taking improves comprehension because it forces students to reformulate material in their own words — the construction of notes is itself the learning event. AI-generated summaries remove that activity entirely, leaving students with a product they did not build."
+    ],
+    "e": [
+     "After a lesson, students close their books and reconstruct the main ideas from memory in their own words before checking against their notes. The reconstruction attempt is the learning event."
+    ]
+   },
+   {
+    "t": "Design Tasks Where the Process Cannot be Outsourced",
+    "p": "Ensure production activities retain their learning function.",
+    "x": [
+     "Hendrick &amp; James argue that writing is thinking — the act of retrieving, wrestling with syntax, and organising logic forges understanding. When AI produces the text, the student possesses the answer but not the understanding. Protect tasks where the making is the point."
+    ],
+    "e": [
+     "Instead of <i>“Write a paragraph on volcanoes,”</i> first ask students to explain volcanic eruptions live to a partner using only a blank diagram. The explanation process forces retrieval, organisation, and generation in real time."
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Slamecka & Graf (1978)",
+    "The Generation Effect: Delineation of a Phenomenon",
+    "Journal of Experimental Psychology: Human Learning and Memory, 4(6), 592–604",
+    "https://doi.org/10.1037/0278-7393.4.6.592"
+   ],
+   [
+    "Bertsch et al. (2007)",
+    "The Generation Effect: A Meta-Analytic Review",
+    "Memory & Cognition, 35(2), 201–210",
+    "https://doi.org/10.3758/BF03193441"
+   ]
+  ],
+  "sub": "Don't Outsource the Cognitive Work",
+  "q": [
+   [
+    "What is the generation effect?",
+    "Students remember information better when they produce it than when they simply read it."
+   ],
+   [
+    "How is offloading different from outsourcing?",
+    "Offloading keeps the student as the thinker. Outsourcing hands the thinking to something else."
+   ]
+  ],
+  "audio": false,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-generation-effect.jpg"
  },
  {
   "id": "the-visualiser-the-complete-guide",
@@ -3633,6 +4777,116 @@
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/everyone-together-anyone.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/everyone-together-anyone.mp3"
+ },
+ {
+  "id": "formative-action-loops",
+  "t": "Formative Action Loops",
+  "d": "2026-03-05",
+  "tags": [
+   "Checking understanding",
+   "Planning"
+  ],
+  "idea": "Evidence of learning only counts when it changes what happens next.",
+  "what": [
+   "By Tom Sherrington and Valentina Devid. We argue that we should shift our language - our thinking - from formative assessment to formative action. Our central claim is simple but powerful: evidence of learning is only meaningful when it leads to action within the learning process itself.",
+   "We emphasise the need for short loops embedded within lessons—moments where teachers intentionally gather information about student understanding and immediately adjust teaching in response."
+  ],
+  "IS": [],
+  "NOT": [],
+  "why": [
+   [
+    "",
+    "We assess students constantly but the question is whether those assessments lead to anything different happening next. Too often, we gather information, mark work, or ask questions, yet the instructional response is weak, delayed, or absent. The result is that assessment becomes descriptive rather than transformative."
+   ],
+   [
+    "",
+    "If assessment is seen as an endpoint, it leads to recording and reporting; if it is part of an action cycle, it leads to adaptation."
+   ],
+   [
+    "",
+    "The power of the loop lies not in asking the question, but in how the answer changes what happens next. If nothing in the instruction shifts, the question was merely a check. It becomes formative only when it leads to a deliberate instructional decision."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Orientate",
+    "p": "Clarify why you are initiating the formative action loop and determine exactly what you need to find out about your students’ current understanding in order to decide the next instructional move.",
+    "x": [
+     "The teacher identifies the specific goal and anticipates likely misconceptions or difficulties."
+    ],
+    "e": [
+     "<i>“By the end of this section, students should be able to explain why the denominator stays the same when adding fractions. I expect some will try to add both numerators and denominators.”</i>"
+    ]
+   },
+   {
+    "t": "Generate",
+    "p": "Elicit evidence.",
+    "x": [
+     "Students are asked to think independently and make their understanding visible through a question, task, or prompt."
+    ],
+    "e": [
+     "Students answer a hinge question on mini-whiteboards: <i>“Which of these fraction additions is correct, and why?”</i>"
+    ]
+   },
+   {
+    "t": "Evaluate",
+    "p": "Analyse the responses to understand where students are in their learning process and determine what this means for instruction.",
+    "x": [
+     "The teacher analyses what the answers reveal about students’ current understanding in relation to the learning goal and may briefly share observed patterns with the class through focused feedback."
+    ],
+    "e": [
+     "The teacher notices that most students chose the correct answer but cannot justify it verbally, indicating procedural success but conceptual weakness."
+    ]
+   },
+   {
+    "t": "Act",
+    "p": "Take informed action.",
+    "x": [
+     "Instruction is adapted—through explanation, modelling, additional practice or clarification—based on the evidence gathered."
+    ],
+    "e": [
+     "The teacher models the fraction addition visually using fraction bars and narrates the reasoning aloud before giving a short guided practice task."
+    ]
+   },
+   {
+    "t": "Verify",
+    "p": "Check again.",
+    "x": [
+     "A similar question or task is posed to determine whether the action improved understanding."
+    ],
+    "e": [
+     "Students answer a new but similar problem independently. This time, most can explain <i>why</i> the denominator remains the same."
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Sherrington (2023)",
+    "Formative Action: A Brilliant Teaching Concept from @toetsrevolutie",
+    "teacherhead.com",
+    "https://teacherhead.com/2023/10/14/formative-action-a-brilliant-teaching-concept-from-toetsrevolutie/"
+   ],
+   [
+    "Devid, Kneyber, Sluijsmans et al. (2023)",
+    "Formative Action: From Instrument to Design",
+    "Book",
+    ""
+   ]
+  ],
+  "sub": "Ensuring Assessment Actually Changes Learning",
+  "q": [
+   [
+    "What are the five parts of the loop?",
+    "Orientate, generate, evaluate, act and verify."
+   ],
+   [
+    "What turns a check into formative action?",
+    "A deliberate instructional decision. If nothing in the teaching shifts, it was only a check."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/formative-action-loops.jpg"
  },
  {
   "id": "explaining-with-precision",
@@ -4618,6 +5872,204 @@
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-simple-model-of-the-mind.jpg"
  },
  {
+  "id": "making-participation-safe",
+  "t": "Making Participation Safe",
+  "d": "2026-01-08",
+  "tags": [
+   "Participation",
+   "Routines"
+  ],
+  "idea": "Lower the social risk, not the challenge, so every student is willing to have a go.",
+  "what": [
+   "Safe Participation is the term I used to describe classroom conditions that allow students to take risks — such as answering questions publicly, asking for help or getting something wrong — without fear of embarrassment, ridicule, or damage to their standing.",
+   "In the classroom, this is about reducing social threat so ALL students can engage with cognitive challenge meaningfully."
+  ],
+  "IS": [
+   [
+    "",
+    "Making it safe for students to take risks (<i>“You’ll have time to think and talk first — then I’ll ask different people to share.”</i>)"
+   ],
+   [
+    "",
+    "Pairing challenge with rehearsal (<i>“I’ve modelled this and we’ve practised together. Now try the next step.”</i>)"
+   ],
+   [
+    "",
+    "Designing participation so everyone is involved (Paired talk, jotting, cold call, whole-class response routines like MWBs.)"
+   ],
+   [
+    "",
+    "Treating errors as the norm (<i>“That’s a useful mistake — let’s unpack it.”</i>)"
+   ],
+   [
+    "",
+    "Providing predictable routines and responses (<i>“Turn and talk to your partner about it... Partner A goes first in 3, 2, 1 and Go.”</i>)"
+   ]
+  ],
+  "NOT": [
+   [
+    "",
+    "Avoiding challenge to protect students’ feelings (<i>“I won’t ask Amy because it might knock her confidence.”</i>)"
+   ],
+   [
+    "",
+    "Letting students opt out of participation (<i>“I’ll just take answers from volunteers so no one feels uncomfortable.”</i>)"
+   ],
+   [
+    "",
+    "Lowering expectations or standards (<i>“As long as they’re happy and working quietly, that’s enough.”</i>)"
+   ],
+   [
+    "",
+    "Encouraging public struggle before preparation (“Explain your thinking Ava— don’t worry if you haven’t quite got it yet.”)"
+   ],
+   [
+    "",
+    "Being ‘nice’ without being clear (Vague praise, inconsistent responses to error, unclear boundaries.)"
+   ]
+  ],
+  "why": [
+   [
+    "",
+    "Working memory is limited, and anxiety consumes the space needed for thinking. When students anticipate embarrassment or worry about how they will be judged, cognitive capacity is diverted away from learning."
+   ],
+   [
+    "",
+    "When participation feels risky, costly or unsafe — because students anticipate embarrassment or judgement — the perceived cost rises and expectancy falls, making attention less likely to be invested in learning."
+   ],
+   [
+    "",
+    "High-success teaching builds confidence, allowing students to focus on learning rather than self-protection."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Establish Routines",
+    "p": "Reduce uncertainty and social risk, across the whole school.",
+    "x": [
+     "Use clear entry routines, Do Nows, consistent lesson structures, and familiar talk formats so students know what to expect."
+    ],
+    "e": [
+     "<i>“Books open. Do Now on the board. You’ve got two minutes.”</i>"
+    ]
+   },
+   {
+    "t": "Set Strong Behavioural Agreements",
+    "p": "Reduce uncertainty and social risk, across the whole school.",
+    "x": [
+     "Make expectations for listening, respectful responses, and handling errors explicit and consistent."
+    ],
+    "e": [
+     "<i>“Remember — eyes on the speaker, no calling out, and we treat mistakes as part of learning.”</i>"
+    ]
+   },
+   {
+    "t": "Use Predictable Participation Norms",
+    "p": "Reduce uncertainty and social risk, across the whole school.",
+    "x": [
+     "Frontload instructions, allow thinking time, and cold call with warmth and support."
+    ],
+    "e": [
+     "<i>“I’ll give you thinking time first, then I’ll ask a few people to share.”</i>"
+    ]
+   },
+   {
+    "t": "Scaffold and Gradually Release",
+    "p": "Help every student take part successfully, lesson by lesson.",
+    "x": [
+     "Model first, practise together, and only increase independence once success is secure."
+    ],
+    "e": [
+     "<i>“Watch this example with me first. Now let’s try the next step together before you do it on your own.”</i>"
+    ]
+   },
+   {
+    "t": "Build in Thinking Time and Jotting",
+    "p": "Help every student take part successfully, lesson by lesson.",
+    "x": [
+     "Give students brief silent writing time to offload working memory and ensure everyone has something to say."
+    ],
+    "e": [
+     "<i>“Take 30 seconds to jot down your idea before we discuss.”</i>"
+    ]
+   },
+   {
+    "t": "Use Paired Talk Before Cold Call",
+    "p": "Help every student take part successfully, lesson by lesson.",
+    "x": [
+     "Allow students to rehearse and refine ideas privately before sharing publicly."
+    ],
+    "e": [
+     "<i>“Turn to your partner and practise your answer by explaining the concept — I’ll ask a few people to share in a moment. Go!”</i>"
+    ]
+   },
+   {
+    "t": "Respond Supportively to Errors",
+    "p": "Show students it is worth trying again, moment by moment.",
+    "x": [
+     "Acknowledge the attempt, clarify the thinking, and move learning forward — without judgement."
+    ],
+    "e": [
+     "<i>“I can see what you were aiming for. Let’s adjust this part and try again.”</i>"
+    ]
+   },
+   {
+    "t": "Think Aloud When Uncertain",
+    "p": "Show students it is worth trying again, moment by moment.",
+    "x": [
+     "Model how to pause, reconsider, and self-correct so students see that thinking is a process, not a performance."
+    ],
+    "e": [
+     "<i>“Hang on — that didn’t come out how I expected. Let me rethink this step.”</i>"
+    ]
+   },
+   {
+    "t": "Keep Feedback Task-Focused",
+    "p": "Show students it is worth trying again, moment by moment.",
+    "x": [
+     "Direct attention to the work and the next step, rather than the student or their ability."
+    ],
+    "e": [
+     "<i>“You’ve got the first step. Now add the example we discussed.”</i>"
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Edmondson (2018)",
+    "The Fearless Organization",
+    "Wiley",
+    ""
+   ],
+   [
+    "Eysenck et al. (2007)",
+    "Anxiety and Cognitive Performance: Attentional Control Theory",
+    "Emotion, 7(2), 336–353",
+    "https://doi.org/10.1037/1528-3542.7.2.336"
+   ],
+   [
+    "Rosenshine (2012)",
+    "Principles of Instruction",
+    "American Educator",
+    "https://www.aft.org/sites/default/files/Rosenshine.pdf"
+   ]
+  ],
+  "sub": "Reduce Risk and Engineer Success for Every Student",
+  "q": [
+   [
+    "Is safe participation about removing challenge?",
+    "No. It is about designing the conditions that make challenge possible for all students."
+   ],
+   [
+    "How can you help a student who fears being wrong?",
+    "Let them rehearse their thinking in paired talk before sharing it."
+   ]
+  ],
+  "audio": false,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/making-participation-safe.jpg"
+ },
+ {
   "id": "retrieval-practice",
   "t": "Retrieval Practice",
   "d": "2026-01-01",
@@ -5461,6 +6913,119 @@
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/cold-calling.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/cold-calling.mp3"
+ },
+ {
+  "id": "inclusive-communication",
+  "t": "Inclusive Communication",
+  "d": "2025-11-13",
+  "tags": [
+   "Explaining",
+   "Participation"
+  ],
+  "idea": "Clear, calm and predictable language helps autistic students take part, and it helps everyone else too.",
+  "what": [
+   "By Martin Ferguson. At its core, communication with autistic children means adapting our language and interaction style to reduce confusion and anxiety, and to create clarity and mutual understanding. Autism is a neurological difference that affects how individuals process language, social cues and sensory input.",
+   "In simple terms, think of it as creating an even playing field where language is clear, direct, and predictable."
+  ],
+  "IS": [],
+  "NOT": [],
+  "why": [
+   [
+    "Miscommunication",
+    "When language is unclear, it can lead to frustration, confusion, and isolation for autistic students."
+   ],
+   [
+    "Inclusive Communication",
+    "By adapting language, we unlock participation and learning potential for every student."
+   ],
+   [
+    "Respecting Differences",
+    "When we value diverse communication styles, we build belonging, confidence, and wellbeing."
+   ],
+   [
+    "Clear Language",
+    "Using structured, concrete language supports understanding for all learners — not just autistic ones."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Slow Down and Pause",
+    "p": "Give students extra time to process and respond.",
+    "x": [
+     "Slowing speech and allowing silence reduces overwhelm and supports comprehension."
+    ],
+    "e": [
+     "After asking a question, silently count to ten before prompting again."
+    ]
+   },
+   {
+    "t": "Use Short, Direct Instructions",
+    "p": "Reduce confusion and make expectations explicit.",
+    "x": [
+     "Keep directions concise and concrete so students know exactly what to do."
+    ],
+    "e": [
+     "Say, “<i>Write three sentences explaining the main idea,”</i> instead of, <i>“Can you expand on that a bit more?”</i>"
+    ]
+   },
+   {
+    "t": "Limit Idioms and Ambiguous Phrases",
+    "p": "Make language predictable and easy to interpret.",
+    "x": [
+     "Avoid figurative or abstract expressions that may cause misunderstanding."
+    ],
+    "e": [
+     "Replace <i>“Hit the ground running”</i> with <i>“Start your work straight away.”</i>"
+    ]
+   },
+   {
+    "t": "Add Visual Supports",
+    "p": "Reinforce spoken instructions and aid memory.",
+    "x": [
+     "Use visuals, colour cues, or schedules to strengthen understanding and recall."
+    ],
+    "e": [
+     "Use colour-coded timetables, icons, or cue cards alongside verbal directions."
+    ]
+   },
+   {
+    "t": "Check Understanding Gently (WIN)",
+    "p": "Ensure clarity without creating pressure.",
+    "x": [
+     "Use calm, open questions to confirm understanding and encourage self-checking."
+    ],
+    "e": [
+     "Ask, <i>“What’s your next step?”</i> instead of <i>“Do you understand?”</i>"
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Gaynor, Alevizos & Butler (2020)",
+    "Is That Clear? Effective Communication in a Neurodiverse World",
+    "Acrobat-Global",
+    ""
+   ],
+   [
+    "Butler (2024)",
+    "How to Adapt Communication to Support Neurodiversity at Work",
+    "Fair Play Talks",
+    "https://www.fairplaytalks.com/2024/03/18/how-to-adapt-your-communication-style-to-support-neurodiversity-at-work/"
+   ]
+  ],
+  "sub": "How to Support Students with Autism Through Language",
+  "q": [
+   [
+    "Why pause for at least ten seconds after a question?",
+    "It gives students time to process the question and respond."
+   ],
+   [
+    "What could you ask instead of “Do you understand?”",
+    "“What’s your next step?”"
+   ]
+  ],
+  "audio": false,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/inclusive-communication.jpg"
  },
  {
   "id": "weekly-monthly-review",
