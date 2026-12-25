@@ -9,8 +9,8 @@
   ],
   "idea": "The more thinking we offload, before and during the lesson, the more attention we have for our students.",
   "what": [
-   "Psychologists Evan Risko and Sam Gilbert call this <b>cognitive offloading</b>: using a physical action, such as writing something down, to reduce the cognitive demands of a task. For us, it means doing the hard thinking before the lesson, and recording what we notice during it, so that our working memory is free and readily available for the students in front of us.",
-   "<b>Cognitive offloading means doing the thinking before the lesson, or getting it onto paper during it, so we can focus on our students' thinking.</b>"
+   "Psychologists Evan Risko and Sam Gilbert call this cognitive offloading: using a physical action, such as writing something down, to reduce the cognitive demands of a task. For us, it means doing the hard thinking before the lesson, and recording what we notice during it, so that our working memory is free and readily available for the students in front of us.",
+   "Cognitive offloading means doing the thinking before the lesson, or getting it onto paper during it, so we can focus on our students' thinking."
   ],
   "IS": [
    [
@@ -462,7 +462,7 @@
   ],
   "idea": "A short, independent cognitive challenge that students begin the minute they walk through the door.",
   "what": [
-   "A Do Now is a short, independent cognitive challenge that students begin the minute they walk through the door. It builds <b>Classroom Culture</b>, giving every lesson the same purposeful start and reinforcing a routine students can run without being told. It also builds <b>Retrieval Practice</b>, activating what students already know and warming up the knowledge your lesson is about to build on. As Doug Lemov argues in <i>Teach Like a Champion</i>, a Do Now lets learning start before the teaching does, so no lesson time is lost while students settle."
+   "A Do Now is a short, independent cognitive challenge that students begin the minute they walk through the door. It builds classroom culture, giving every lesson the same purposeful start and reinforcing a routine students can run without being told. It also builds retrieval practice, activating what students already know and warming up the knowledge your lesson is about to build on. As Doug Lemov argues in <i>Teach Like a Champion</i>, a Do Now lets learning start before the teaching does, so no lesson time is lost while students settle."
   ],
   "IS": [
    [
@@ -1087,7 +1087,7 @@
   "idea": "Put information that belongs together in one place, so students think instead of searching.",
   "what": [
    "Split attention happens when students have to combine two or more sources of information that have been separated, either in space or in time. The sources need to be combined to understand the material, so students must hold information from one in working memory while they search the other for its match.",
-   "<b>The <i>split-attention effect</i> is the finding that students learn more when those sources are physically joined together, or presented at the same moment.</b>"
+   "The <i>split-attention effect</i> is the finding that students learn more when those sources are physically joined together, or presented at the same moment."
   ],
   "IS": [
    [
@@ -2902,7 +2902,7 @@
   "idea": "Strategies are how principles get enacted. A strategy without a principle is theatre; a principle without a strategy is a slogan.",
   "what": [
    "Most teachers can name loads of classroom strategies: cold calling, mini-whiteboards, hinge questions, exit tickets, worked examples, retrieval starters, Do Nows, Turn and Talk, choral response. The list goes on. Training introduces more. Books add more. This newsletter certainly does! Yet far fewer teachers could explain, off the top of their head, the purpose each strategy serves. This edition argues that effective teaching starts not with strategies, but with principles. Knowing the <i>why</i> before the <i>what</i>. Understanding the instructional principle before implementing a specific technique.",
-   "<b>A strategy is what you do. A principle is why you do it.</b>"
+   "A strategy is what you do. A principle is why you do it."
   ],
   "IS": [
    [
@@ -3047,7 +3047,7 @@
   "idea": "Talk is a set of learnable skills. Structure it, and it improves thinking.",
   "what": [
    "Oracy is the ability to use speaking and listening skills effectively across a range of purposes and contexts. It is a set of learnable skills that can be explicitly taught, practised, and improved, in any subject, at any phase.",
-   "Oracy encompasses two different modes of talk. <b>Presentational talk</b> is polished, rehearsed, and directed at an audience. <b>Exploratory talk</b> is tentative, generative, and collaborative: thinking aloud, building on a partner’s idea, reasoning through a problem together. Most schools currently develop the first and neglect the second. Crucially, both matter."
+   "Oracy encompasses two different modes of talk. Presentational talk is polished, rehearsed, and directed at an audience. Exploratory talk is tentative, generative, and collaborative: thinking aloud, building on a partner’s idea, reasoning through a problem together. Most schools currently develop the first and neglect the second. Crucially, both matter."
   ],
   "IS": [
    [
@@ -3380,8 +3380,8 @@
   ],
   "idea": "When the material is complex, have students produce a full answer instead of only thinking it.",
   "what": [
-   "<b>Overt Retrieval</b> is any retrieval attempt that requires a complete, articulated response. Writing it down, explaining it to a partner, saying it aloud, holding up a whiteboard. The answer has to be produced, not just felt.",
-   "<b>Covert Retrieval</b> is silent, mental recall. Thinking through the answer in your head without producing any visible response. It is what most students are doing when you ask them to think before you take answers."
+   "Overt retrieval is any retrieval attempt that requires a complete, articulated response. Writing it down, explaining it to a partner, saying it aloud, holding up a whiteboard. The answer has to be produced, not just felt.",
+   "Covert retrieval is silent, mental recall. Thinking through the answer in your head without producing any visible response. It is what most students are doing when you ask them to think before you take answers."
   ],
   "IS": [],
   "NOT": [],
@@ -4669,7 +4669,7 @@
   "idea": "Move deliberately between whole-class response, paired talk and cold calling so that everyone thinks.",
   "what": [
    "Ensuring that all students are thinking is one of the most challenging and important aspects of effective teaching. If <i>“memory is the residue of thought”</i>, how do we design lessons that ensure 100% of students are attentive and cognitively engaged?",
-   "ETA categorises inclusive participation strategies into three broad levels: <b>Everyone</b> (whole-class response), <b>Together</b> (structured pair talk), and <b>Anyone</b> (individual accountability). Participation can move deliberately between these three levels during a lesson, helping teachers sample thinking across the whole classroom."
+   "ETA categorises inclusive participation strategies into three broad levels: Everyone (whole-class response), Together (structured pair talk), and Anyone (individual accountability). Participation can move deliberately between these three levels during a lesson, helping teachers sample thinking across the whole classroom."
   ],
   "IS": [
    [
@@ -6128,24 +6128,20 @@
   ],
   "why": [
    [
-    "",
-    "The testing effect (retrieval practice) is one of the most replicated findings in cognitive science. Studies consistently show that retrieving information leads to better long-term retention than re-reading, highlighting or passive review."
+    "It Changes Long-Term Memory",
+    "The testing effect is one of the most replicated findings in cognitive science. Studies consistently show that retrieving information leads to better long-term retention than re-reading, highlighting or passive review."
    ],
    [
-    "Lethal Mutation 1",
-    "Retrieval practice is introduced too early"
+    "It Makes the Path Clearer",
+    "New learning is like a faint trail through fresh snow. Without reinforcement, it quickly fills in and disappears. Retrieval makes learners travel the route again, compacting the snow and making it easier to follow next time."
    ],
    [
-    "Lethal Mutation 2",
-    "Retrieval practice is applied to complex material"
+    "It Strengthens Schema",
+    "Each successful act of retrieval strengthens existing networks of knowledge and increases the likelihood that the information can be recalled again in the future."
    ],
    [
-    "Lethal Mutation 3",
-    "Retrieval practice is poorly aligned with curriculum priorities"
-   ],
-   [
-    "Lethal Mutation 4",
-    "Retrieval practice is stacked with too many steps at once"
+    "It Only Works When Designed Well",
+    "Retrieval doesn’t work equally well in all conditions. It loses its power when it’s introduced too early, applied to complex material, poorly aligned with curriculum priorities, or stacked with too many steps at once."
    ]
   ],
   "steps": [
@@ -8034,27 +8030,61 @@
   ],
   "idea": "Open each lesson with five to eight minutes of recall that prepares students for what comes next.",
   "what": [
-   "Rosenshine’s first principle is simple: begin each lesson with a short review of previous learning. The aim isn’t to test students or trip them up — it’s to warm up their memory, make prior knowledge available, and prepare the ground for new content.",
-   "It can take many forms: a quick quiz, a short recap task, a moment to turn and talk. What matters is that every student is engaged in active recall. Keep it to 5–8 minutes, include everyone, and vary the format."
+   "Rosenshine’s first principle is simple: begin each lesson with a short review of previous learning. The aim isn’t to test students or trip them up. It’s to warm up their memory, make prior knowledge available, and prepare the ground for new content.",
+   "It can take many forms: a quick quiz, a brain dump, flashcards, spotting the error in a worked example, or going over homework. Think of it as stretching before a run. Without it, students may stumble when they need to build on what they’ve learned."
   ],
-  "IS": [],
-  "NOT": [],
+  "IS": [
+   [
+    "Short",
+    "Five to eight minutes is enough to activate memory without eating into the main lesson."
+   ],
+   [
+    "For Every Student",
+    "Everyone recalls, not just the quick or confident few."
+   ],
+   [
+    "Varied",
+    "Quizzes, discussion and recall prompts are rotated to keep review fresh."
+   ],
+   [
+    "Linked to Today",
+    "The knowledge recalled is the knowledge the new lesson depends on."
+   ]
+  ],
+  "NOT": [
+   [
+    "A Test",
+    "It prepares students for new learning. It isn’t there to catch them out."
+   ],
+   [
+    "Just Five Quiz Questions",
+    "A quiz is one option among many, and recall should be rich and generative."
+   ],
+   [
+    "Weekly or Monthly Review",
+    "Those combat forgetting over time. Daily review gets students ready for today."
+   ],
+   [
+    "A Vague Recap",
+    "“What did we do last time?” rarely activates the knowledge students need."
+   ]
+  ],
   "why": [
    [
     "Retrieval Strengthens Memory",
-    "Actively recalling knowledge makes it more durable and easier to access in future."
+    "Actively recalling knowledge makes it more durable and easier to access in future. A review doesn’t just remind students of what they learned yesterday, it strengthens their memory of it."
    ],
    [
     "It Reduces Cognitive Load",
-    "Refreshing what’s already been learned frees up working memory for new ideas."
+    "Refreshing what’s already been learned frees up working memory for new ideas. Students aren’t searching for old knowledge at the same time as they’re trying to make sense of something new."
    ],
    [
     "Connects Old and New",
-    "Review builds links from prior knowledge to the lesson ahead."
+    "Review builds links from prior knowledge to the lesson ahead. Like warmed-up glue, it helps new learning bond securely, rather than sliding off shaky foundations."
    ],
    [
     "Surfaces Gaps Early",
-    "Teachers see where students are uncertain and can address misunderstandings quickly."
+    "Teachers see where students are uncertain and can address misunderstandings before they take root, rather than discovering them halfway through the new content."
    ]
   ],
   "steps": [
@@ -8062,7 +8092,7 @@
     "t": "Set the Purpose",
     "p": "Signal that review is to prepare for new learning, not to test.",
     "x": [
-     "Frame review as a warm-up that helps everyone succeed in the upcoming lesson."
+     "Frame review as a warm-up that helps everyone succeed in the upcoming lesson. Keep the tone low-stakes, so students see it as preparation and not a judgement."
     ],
     "e": [
      "<i>“Let’s warm up with a recap—this will help with the ideas we’re tackling today.”</i>"
@@ -8072,7 +8102,7 @@
     "t": "Ask Generative Recall Questions",
     "p": "Prompt students to think, not guess.",
     "x": [
-     "Use specific questions that activate schema and link to today’s topic—not vague <i>“what did we do last time?”</i> prompts."
+     "Use specific questions that activate schema and link to today’s topic, not vague <i>“what did we do last time?”</i> prompts. Mix questions from yesterday, last week and last term."
     ],
     "e": [
      "<i>“Explain how evaporation links to the water cycle—jot your answer. Start with…”</i>"
@@ -8082,7 +8112,7 @@
     "t": "Ensure Everyone Participates",
     "p": "Build whole-class accountability.",
     "x": [
-     "Involve every student with mini-whiteboards, pair checks, or silent self-quizzing."
+     "Involve every student with mini-whiteboards, pair checks or silent self-quizzing. If only a few hands go up, only a few students are retrieving."
     ],
     "e": [
      "<i>“Everyone sketch the diagram—3, 2, 1, show.”</i>"
@@ -8092,7 +8122,7 @@
     "t": "Reveal and Self-Check",
     "p": "Make feedback instant and efficient.",
     "x": [
-     "Provide model answers quickly so students can self-check and reflect on gaps."
+     "Provide model answers quickly so students can self-check and reflect on gaps. For a brain dump or concept map, reveal the full version and let students add what they missed."
     ],
     "e": [
      "<i>“Here’s the full answer—check yours and underline any gaps.”</i>"
@@ -8102,7 +8132,7 @@
     "t": "Address Misconceptions",
     "p": "Focus teaching time on what’s missing.",
     "x": [
-     "Highlight tricky areas, discuss common confusions, and reteach where needed."
+     "Highlight tricky areas, discuss common confusions, and reteach where needed. Working through an error explicitly stops it from carrying over into the new content."
     ],
     "e": [
      "<i>“Lots of you confused mass with weight—let’s straighten that out.”</i>"
@@ -8112,7 +8142,7 @@
     "t": "Explicitly Link Forward",
     "p": "Show why the review matters.",
     "x": [
-     "Explicitly connect the recalled knowledge to the new material in the lesson."
+     "Explicitly connect the recalled knowledge to the new material in the lesson, so students can see that the review was the first step and not a separate activity."
     ],
     "e": [
      "<i>“Your recap of plant cell parts is vital—today we’ll see how each part works in photosynthesis.”</i>"
@@ -8414,11 +8444,45 @@
   ],
   "idea": "Find out what students have learned at the end of a lesson, so that you can respond in the next one.",
   "what": [
-   "Exit tickets are short, low-stakes reflections at the end of a lesson that check whether students have grasped the key learning objectives. They might be a single multiple-choice question, a short written answer, or a quick problem to solve. Their purpose is simple: find out what students have learned so you can respond.",
-   "In terms of format, exit tickets don’t have to be limited to small slips of paper. They might take the form of a short paragraph, a completed diagram, or a set of answers in an exercise book."
+   "Exit tickets are short, low-stakes reflections at the end of a lesson that check whether students have grasped the key learning objectives. Their purpose is simple: find out what students have learned so you can respond.",
+   "They don’t have to be small slips of paper. They might be a short paragraph, a completed diagram, or a set of answers in an exercise book. A particularly efficient option is a simple multiple-choice question linked to the learning intention: quick to complete, easy to analyse, and ideal for spotting misconceptions before the next lesson."
   ],
-  "IS": [],
-  "NOT": [],
+  "IS": [
+   [
+    "Focused",
+    "One or two questions, directly linked to the lesson’s learning objective."
+   ],
+   [
+    "Concise",
+    "Quick for students to complete and for teachers to review."
+   ],
+   [
+    "Practical",
+    "Minimal materials and no unnecessary workload."
+   ],
+   [
+    "Actionable",
+    "The answers provide information that can shape the next lesson."
+   ]
+  ],
+  "NOT": [
+   [
+    "A Test",
+    "They’re low-stakes. The point is to inform teaching, not to grade students."
+   ],
+   [
+    "A Pile of Marking",
+    "Responses are sorted for patterns, not marked one by one."
+   ],
+   [
+    "A Survey of Feelings",
+    "“How confident are you?” doesn’t show what students can do."
+   ],
+   [
+    "A Routine for Its Own Sake",
+    "If nothing changes as a result, the ticket hasn’t done its job."
+   ]
+  ],
   "why": [
    [
     "They Reveal What Landed",
@@ -8426,11 +8490,15 @@
    ],
    [
     "They Promote Retrieval",
-    "When crafted around the lesson’s learning objective, exit tickets prompt students to recall without aids — an evidence-backed way to strengthen long-term memory."
+    "When crafted around the lesson’s learning objective, exit tickets prompt students to recall without aids, an evidence-backed way to strengthen long-term memory."
    ],
    [
     "They Enable Responsive Teaching",
-    "If all students understood, move on. If none understood, reteach. If some understood, use techniques like model answers, RAG-marking, or targeted groupings to support understanding."
+    "Most importantly, they let you pivot quickly based on what the data reveals. If all students understood, move on. If none understood, reteach. If some understood, use techniques like model answers, RAG-marking or targeted groupings to support understanding."
+   ],
+   [
+    "They Sharpen Planning",
+    "Writing one or two questions that capture the core knowledge makes you decide what matters most in the lesson. What comes back then helps you plan your next steps with precision."
    ]
   ],
   "steps": [
@@ -8438,7 +8506,7 @@
     "t": "Divide",
     "p": "Quickly sort responses to identify overall patterns of understanding.",
     "x": [
-     "Split exit ticket answers into three groups: <b>Yes</b> (fully correct), <b>No</b> (incorrect), and <b>Maybe</b> (partially correct or unclear)."
+     "Give students 1–3 minutes to respond, then split their answers into three groups: <b>Yes</b> (fully correct), <b>No</b> (incorrect), and <b>Maybe</b> (partially correct or unclear). You’re looking for the overall pattern, so sort quickly and don’t stop to mark."
     ],
     "e": [
      "After a lesson on fractions, place responses into piles: <i>Yes</i> – correctly simplify 4/8 to 1/2; <i>No</i> – incorrect answers; <i>Maybe</i>– correct answer but unclear working."
@@ -8448,7 +8516,7 @@
     "t": "Dig",
     "p": "Identify common misconceptions or gaps in knowledge.",
     "x": [
-     "Examine the <i>No</i> and <i>Maybe</i> piles to find recurring errors or misunderstandings that need targeted attention."
+     "Examine the <i>No</i> and <i>Maybe</i> piles to find recurring errors or misunderstandings that need targeted attention. The two piles often tell you different things: a <i>No</i> pile may show confusion about the method itself, while a <i>Maybe</i> pile shows slips and incomplete answers."
     ],
     "e": [
      "Notice that most <i>No</i> responses confuse numerator and denominator when simplifying fractions."
@@ -8458,7 +8526,7 @@
     "t": "Decide",
     "p": "Plan targeted next steps to address the learning needs revealed by the data.",
     "x": [
-     "Choose appropriate follow-up: reteach, provide extra modelling, give more practice, or address in the starter of the next lesson."
+     "Choose appropriate follow-up: reteach, provide extra modelling, give more practice, or address it in the starter of the next lesson. Match the response to the pile. Students in <i>No</i> may need the idea retaught in a small group, while those in <i>Maybe</i> may only need more guided practice."
     ],
     "e": [
      "Begin the next lesson with a short modelling session on simplifying fractions, followed by guided practice."
@@ -8992,28 +9060,61 @@
   ],
   "idea": "A deliberate pause after a question gives every student the space to think and shape an answer.",
   "what": [
-   "Wait time is the planned, brief, and deliberate pause between asking a question and inviting a response from a student. This pause gives students the space to process the question and formulate an answer.",
-   "Waiting longer than feels comfortable can seem awkward at first, but it’s in that quiet moment that real thinking happens. There’s no magic number for wait time, but research suggests having a short delay makes a meaningful difference to learning.",
-   "Research also highlights the power of Wait Time 2 — the pause after a student finishes answering. This short, deliberate silence gives the student space to elaborate on their ideas, clarify their thinking, or add detail without feeling rushed."
+   "Wait time is the planned, brief and deliberate pause between asking a question and inviting a response from a student. This pause gives students the space to process the question and formulate an answer. There’s no magic number, but research suggests that even a short delay makes a meaningful difference to learning.",
+   "There’s a second pause too. Wait Time 2 comes after a student finishes answering. It gives them space to elaborate or clarify, and gives everyone else time to process what was said and consider how they might build on it."
   ],
-  "IS": [],
-  "NOT": [],
+  "IS": [
+   [
+    "Planned",
+    "The pause is deliberate, and students know why it’s there."
+   ],
+   [
+    "For Everyone",
+    "Every student thinks before anyone is asked to answer."
+   ],
+   [
+    "Matched to the Question",
+    "Three to five seconds is a good start, with longer for complex questions."
+   ],
+   [
+    "Used Twice",
+    "Once after the question, and again after the answer."
+   ]
+  ],
+  "NOT": [
+   [
+    "An Awkward Silence",
+    "It can feel uncomfortable, but that quiet moment is where real thinking happens."
+   ],
+   [
+    "A Chance to Rephrase",
+    "Talking through the pause interrupts the thinking it was meant to protect."
+   ],
+   [
+    "Waiting for Hands",
+    "The aim is for all students to think, not for the quickest to volunteer."
+   ],
+   [
+    "Needed for Every Question",
+    "It matters most when students have to explain, justify or evaluate."
+   ]
+  ],
   "why": [
    [
     "Answers Get Better",
-    "Mary Budd Rowe found that when teachers pause for at least three seconds after asking a question or following a student’s response, classroom interactions and learning outcomes improve significantly."
+    "Mary Budd Rowe found that when teachers pause for at least three seconds after a question or a student’s response, classroom interactions and learning outcomes improve significantly. Responses often doubled in length, students asked more questions, and teachers asked more higher-order ones."
    ],
    [
     "More Students Think",
-    "Building in wait time means that students are less likely to stay silent, default to saying, <i>“I don’t know”</i> or panic and guess the answer."
+    "Building in wait time means that students are less likely to stay silent, default to saying, <i>“I don’t know”</i> or panic and guess the answer. Instead, they can construct a more thoughtful response and explain their reasoning."
    ],
    [
     "It Protects Retrieval",
-    "When we rush the time students have to retrieve information, we effectively cut short a valuable learning opportunity."
+    "Generating an answer to a question helps strengthen memory and improve long-term retention. When we rush the time students have to retrieve information, we effectively cut short a valuable learning opportunity."
    ],
    [
     "We Wait Less Than We Think",
-    "Video studies reveal that many teachers believe they wait 4–5 seconds when, in reality, it’s often less than one."
+    "Video studies reveal that many teachers believe they wait 4–5 seconds when, in reality, it’s often less than one. Using wait time well takes a shift in mindset: learning shouldn’t feel rushed."
    ]
   ],
   "steps": [
@@ -9021,7 +9122,7 @@
     "t": "Plan Your Questions",
     "p": "Create space-worthy prompts.",
     "x": [
-     "Prepare questions in advance that require explanation, justification, or evaluation—not just recall."
+     "Prepare questions in advance that require explanation, justification or evaluation, not just recall. A question that can be answered in a word doesn’t give students much to do with the time."
     ],
     "e": [
      "<i>“What evidence supports this conclusion?”</i> instead of <i>“What year did it happen?”</i>"
@@ -9029,9 +9130,9 @@
    },
    {
     "t": "Set Up Wait Time",
-    "p": "Set expectations and reduce anxiety",
+    "p": "Set expectations and reduce anxiety.",
     "x": [
-     "Tell students you expect them to pause and think before answering (some students may need to jot down answers)."
+     "Tell students you expect them to pause and think before answering, and explain why: it helps everyone process the question and come up with their best ideas. Some students may need to jot down answers."
     ],
     "e": [
      "<i>“I’m going to ask a question. I’d like everyone to think for a few seconds before I cold call any answers.”</i>"
@@ -9041,7 +9142,7 @@
     "t": "Wait Time 1",
     "p": "Ensure a genuine and adequate pause for thinking.",
     "x": [
-     "After asking the question, silently count to 3–5 (or longer for complex questions). Resist the urge to rephrase or fill the silence."
+     "After asking the question, silently count to 3–5 (or longer for complex questions). Resist the urge to rephrase, fill the silence or jump in and rescue students. Let them grapple with the question."
     ],
     "e": [
      "Count <i>“one… two… three…”</i> silently in your head before checking if students are ready."
@@ -9051,7 +9152,7 @@
     "t": "Sample Responses",
     "p": "Normalise active participation.",
     "x": [
-     "Cold call students to share their responses, acknowledging the value of effort and reasoning."
+     "Cold call students to share their responses, acknowledging the value of effort and reasoning. Because everyone has had time to think, anyone can reasonably be asked."
     ],
     "e": [
      "<i>“OK, let’s hear from Dom. I’d love to hear what you’ve been thinking.”</i>"
@@ -9061,7 +9162,7 @@
     "t": "Wait Time 2",
     "p": "Let answers land and encourage elaboration.",
     "x": [
-     "After a student responds, pause again before commenting—allowing others to process or build on the idea."
+     "After a student responds, pause again before commenting, allowing them to add detail and others to process or build on the idea. Try not to evaluate the answer straight away."
     ],
     "e": [
      "<i>“Thank you, Dom. (Pause…) Who can build on that?”</i>"
