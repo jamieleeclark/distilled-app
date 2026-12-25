@@ -5852,7 +5852,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/provide-scaffolds-for-difficult-tasks.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/provide-scaffolds-for-difficult-tasks.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/provide-scaffolds-for-difficult-tasks.mp3",
+  "branded": true
  },
  {
   "id": "obtain-a-high-success-rate",
