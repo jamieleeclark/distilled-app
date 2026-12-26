@@ -25,7 +25,7 @@ for e in E:
     words = lambda x: len(re.sub('<[^>]+>', '', x).split())
     if len(e.get('what') or []) != 1 or words(e['what'][0]) > 85: bad.append(f'{k}: what should be one paragraph of about 80 words')
     if (len(e.get('IS') or []), len(e.get('NOT') or [])) not in ((3, 3), (0, 0)): bad.append(f'{k}: IS and NOT should have three points each')
-    if any(not x[0].strip() for x in (e.get('IS') or []) + (e.get('NOT') or [])): bad.append(f'{k}: every IS and NOT point needs a heading')
+    if any(not x[0].strip() or not x[1].strip() for x in (e.get('IS') or []) + (e.get('NOT') or [])): bad.append(f'{k}: every IS and NOT point needs a heading and a line of text')
     if not 0 < len(e.get('why') or []) <= 3 or sum(words(' '.join(x)) for x in e['why']) > 150: bad.append(f'{k}: why should have at most three headings and 150 words')
     if e.get('off') and e.get('pop'): bad.append(f'{k}: hidden but popular')
 if sorted(e['pop'] for e in E if e.get('pop')) != list(range(1, 11)): bad.append('Popular should be 1 to 10')
