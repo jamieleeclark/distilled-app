@@ -21,6 +21,11 @@ for e in E:
     if not os.path.isfile(f'v1/wid/{k}.jpg'): bad.append(f'{k}: small picture for the widget')
     if e.get('audio') and (e.get('audioUrl') != f'{BASE}audio/{k}.mp3' or not os.path.isfile(f'v1/audio/{k}.mp3')): bad.append(f'{k}: audio')
     if not e.get('audio') and 'audioUrl' in e: bad.append(f'{k}: audioUrl without audio')
+    # The short format every edition follows, so people go to the newsletter for the rest.
+    words = lambda x: len(re.sub('<[^>]+>', '', x).split())
+    if len(e.get('what') or []) != 1 or words(e['what'][0]) > 85: bad.append(f'{k}: what should be one paragraph of about 80 words')
+    if (len(e.get('IS') or []), len(e.get('NOT') or [])) not in ((3, 3), (0, 0)): bad.append(f'{k}: IS and NOT should have three points each')
+    if not 0 < len(e.get('why') or []) <= 3 or sum(words(' '.join(x)) for x in e['why']) > 150: bad.append(f'{k}: why should have at most three headings and 150 words')
     if e.get('off') and e.get('pop'): bad.append(f'{k}: hidden but popular')
 if sorted(e['pop'] for e in E if e.get('pop')) != list(range(1, 11)): bad.append('Popular should be 1 to 10')
 if len(sys.argv) > 1:
