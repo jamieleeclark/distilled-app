@@ -329,14 +329,6 @@
    [
     "Develops Learner Independence",
     "Formative assessment helps students understand what success looks like, evaluate their own learning and take greater responsibility for their improvement."
-   ],
-   [
-    "Improves Teaching Efficiency",
-    "By identifying misunderstandings as they arise, we can address them before they become entrenched."
-   ],
-   [
-    "Strengthens Long-Term Memory",
-    "When formative assessment incorporates strategies such as retrieval practice, it can strengthen long-term retention."
    ]
   ],
   "steps": [
@@ -615,10 +607,6 @@
     "Attention is social. Forrin and colleagues (2021) found that observing attentive peers made people more likely to attend, while observing distracted peers made their own attention more likely to drift. Attention can spread. Distraction can too."
    ],
    [
-    "Classroom Environments Should Support Attention",
-    "Fisher, Godwin and Seltman (2014) found that young children in a highly decorated classroom were more distracted and learned less than in a sparsely decorated one."
-   ],
-   [
     "Working Memory is the Bottleneck",
     "Once attention is secured, it needs somewhere to go, and working memory is severely limited. Leaving novices to search for what matters uses up the same capacity they need to understand it."
    ],
@@ -685,12 +673,6 @@
     "Attention Spreads Between Students in a Learning Environment",
     "Journal of Experimental Psychology: Applied, 27(2), 276–291",
     "https://doi.org/10.1037/xap0000341"
-   ],
-   [
-    "Fisher, Godwin & Seltman (2014)",
-    "Visual Environment, Attention Allocation, and Learning in Young Children",
-    "Psychological Science, 25(7), 1362–1370",
-    "https://doi.org/10.1177/0956797614533801"
    ],
    [
     "Keller, Davidesco & Tanner (2020)",
@@ -1761,11 +1743,7 @@
    ],
    [
     "Closure Has to Be Experienced",
-    "A task doesn't end for a student's attention just because you've announced it's over. Closure has to be experienced, not just declared, and Leroy's studies suggest that experience is shaped by how the task ends."
-   ],
-   [
-    "A Note of Caution",
-    "Leroy's research is about task switching in a lab, not classrooms, so treat what follows as a plausible extrapolation, not a re-statement of her findings."
+    "A task doesn't end for a student's attention just because you've announced it's over. Closure has to be experienced, not just declared, and Leroy's studies suggest that experience is shaped by how the task ends. Leroy's research is about task switching in a lab, not classrooms, so treat what follows as a plausible extrapolation, not a re-statement of her findings."
    ]
   ],
   "steps": [
@@ -2732,10 +2710,6 @@
   ],
   "why": [
    [
-    "",
-    "In <i>The De-intellectualisation of Teaching</i>, Hughes (2026) argues that teaching has gradually been flattened into the performance of approved techniques. The evaluation often becomes little more than a checklist for SLT: <i>Did the teacher cold call?</i> Yes. <i>Use mini-whiteboards?</i> Yes."
-   ],
-   [
     "Thinking in principles makes substitution possible",
     "If mini-whiteboards do not fit today's lesson, cold calling may serve the same principle. The strategy is negotiable; the principle is not."
    ],
@@ -2745,7 +2719,7 @@
    ],
    [
     "Thinking in principles makes professional judgement possible",
-    "The professional judgement Hughes describes—choosing, adapting and responding in the moment—depends on knowing which principle you are trying to enact. Without a guiding principle, judgement becomes guesswork."
+    "The professional judgement Hughes (2026) describes—choosing, adapting and responding in the moment—depends on knowing which principle you are trying to enact. Without a guiding principle, judgement becomes guesswork."
    ]
   ],
   "steps": [
@@ -3016,14 +2990,6 @@
     "Evidence of learning is only useful if it changes what happens next. A board check that produces no adjustment is more theatre than formative assessment."
    ],
    [
-    "They Lower the Cost of Being Wrong",
-    "A wrong answer on a board disappears in seconds, so students are more likely to reveal what they actually think."
-   ],
-   [
-    "They Inform Tomorrow’s Teaching",
-    "Teachers who use MWBs well notice patterns, such as the same misconception across ten boards."
-   ],
-   [
     "They Turn Checking Into Retrieval",
     "Writing an answer means pulling information from memory and producing it, not simply recognising it."
    ]
@@ -3148,10 +3114,6 @@
    [
     "Overt Wins When It’s Hard",
     "Across two experiments with 480 students, overt retrieval outperformed covert retrieval. The gap between overt and covert was largest exactly where the material was hardest."
-   ],
-   [
-    "Covert Has Its Place",
-    "Covert retrieval takes less time. For simple material, the trade-off is worth it. Students retain just as much, in less time. The problem only appears when the material gets complex."
    ]
   ],
   "steps": [
@@ -3463,10 +3425,6 @@
     "Students can only retrieve what was properly formed in working memory first. Without rehearsal, retrieval practice tests nothing."
    ],
    [
-    "It Must Involve Everyone",
-    "A teacher asking one student to explain while others watch is not rehearsal for the class. Every student needs to do the mental work."
-   ],
-   [
     "Verbal Rehearsal Is Powerful",
     "Saying it, explaining it, and using it aloud strengthens the memory trace in ways that silent listening cannot."
    ]
@@ -3621,10 +3579,6 @@
    [
     "Some Students Carry More of the Load",
     "Students with ADHD, autism spectrum conditions, and anxiety find transitions disproportionately difficult. Structure is a form of inclusion."
-   ],
-   [
-    "Habits Compound",
-    "Every chaotic transition makes the next one harder to manage. Every smooth one builds the habit."
    ]
   ],
   "steps": [
@@ -3753,12 +3707,8 @@
     "A meta-analysis of 86 studies confirmed that self-generated information was remembered significantly better than information that was simply read."
    ],
    [
-    "Offloading",
-    "Using a diagram, writing notes, working through steps on paper — frees up working memory while keeping the student as the thinker."
-   ],
-   [
-    "Outsourcing",
-    "Asking AI to explain, summarise, write, or produce — transfers the thinking itself to an external agent."
+    "Offloading Isn’t Outsourcing",
+    "Using a diagram, writing notes or working through steps on paper frees up working memory while keeping the student as the thinker. Asking AI to explain, summarise, write, or produce transfers the thinking itself to an external agent."
    ]
   ],
   "steps": [
@@ -4856,10 +4806,6 @@
     "They reduce unnecessary cognitive load by removing ambiguity about where to focus and how to engage."
    ],
    [
-    "Equity by Design",
-    "They support all learners by teaching attentional habits explicitly, rather than assuming self-regulation."
-   ],
-   [
     "Autonomy Over Time",
     "They lay the foundations for independence by making attention habitual, predictable, and transferable."
    ]
@@ -5013,10 +4959,6 @@
    [
     "Makes Classrooms More Equitable",
     "It adjusts support based on what students actually understand — not what we assume about their ability."
-   ],
-   [
-    "Prevents Misunderstandings Taking Hold",
-    "Learning improves when teachers regularly check understanding and adapt their teaching in response."
    ],
    [
     "Builds Independence",
@@ -5306,10 +5248,6 @@
    [
     "Teacher Time Is Freed Up",
     "A routine that’s designed well removes the need for repeated instruction and correction."
-   ],
-   [
-    "Lessons Feel Calmer",
-    "The classroom feels calm, purposeful, and fair."
    ]
   ],
   "steps": [
@@ -5458,10 +5396,6 @@
    [
     "Insufficient Background Knowledge",
     "Without prior knowledge, new ideas have nothing to attach to and quickly fade."
-   ],
-   [
-    "Doing Without Thinking",
-    "Activity and compliance can create the illusion of learning without real thinking."
    ]
   ],
   "steps": [
@@ -5788,10 +5722,6 @@
     "New learning is like a faint trail through fresh snow. Without reinforcement, it quickly disappears. Retrieval makes learners travel the route again, making it easier to follow next time."
    ],
    [
-    "It Strengthens Schema",
-    "Each successful act of retrieval strengthens existing networks of knowledge and increases the likelihood that the information can be recalled again in the future."
-   ],
-   [
     "It Only Works When Designed Well",
     "Retrieval doesn’t work equally well in all conditions. It loses its power when it’s introduced too early, applied to complex material, poorly aligned with curriculum priorities, or stacked with too many steps at once."
    ]
@@ -5950,10 +5880,6 @@
    [
     "More Secure Schemas",
     "Students grasp the structure and method of a task more quickly, enabling better transfer to new but related problems. They often outperform peers who solved problems from the outset, even on later independent tasks."
-   ],
-   [
-    "It Isn’t Spoon-Feeding",
-    "Worked examples don’t lower the bar. They build the cognitive foundations that make independent thinking possible."
    ]
   ],
   "steps": [
@@ -6100,10 +6026,6 @@
    [
     "The Pair Phase Matters",
     "Quiet thinking alone isn’t enough. Checking ideas with a peer and rehearsing wording plays a crucial role in building confidence to turn private thinking into public participation."
-   ],
-   [
-    "Answers Get Richer",
-    "When the routine is embedded, more students are willing to contribute, and their answers show more elaboration and better vocabulary."
    ]
   ],
   "steps": [
@@ -6400,10 +6322,6 @@
     "Students can’t attend to two streams of information at once. A predictable cue makes transitions easier to follow and creates a shared reset."
    ],
    [
-    "It Protects Working Memory",
-    "When working memory is cluttered with noise, transitions and half-heard information, there’s very little space left for real thinking."
-   ],
-   [
     "It Supports Vulnerable Students",
     "A calm, familiar routine helps students with SEND or anxiety, because they know what is about to happen and what is expected."
    ],
@@ -6557,16 +6475,8 @@
     "Cold Calling prompts students to pull knowledge into working memory, reinforcing retention and schema building."
    ],
    [
-    "It Builds Equity and Belonging",
-    "Quiet, anxious or hesitant students are gently brought into the conversation so they feel that they belong."
-   ],
-   [
     "It Normalises Mistakes",
     "Phrases like <i>“Not quite — what were you thinking?”</i> turn errors into learning opportunities, helping students build confidence."
-   ],
-   [
-    "It Sharpens Decision-Making",
-    "Live responses reveal who is secure, who is unsure and who needs support, enabling more precise, responsive teaching."
    ]
   ],
   "steps": [
@@ -6697,10 +6607,6 @@
    [
     "Respecting Differences",
     "When we value diverse communication styles, we build belonging, confidence, and wellbeing."
-   ],
-   [
-    "Clear Language",
-    "Using structured, concrete language supports understanding for all learners — not just autistic ones."
    ]
   ],
   "steps": [
@@ -6835,14 +6741,6 @@
    [
     "Deepens Understanding",
     "Recalling past learning in new contexts builds schema and connects ideas across topics."
-   ],
-   [
-    "Frees Cognitive Load",
-    "When essential knowledge is retrieved automatically, working memory is released for deeper thinking."
-   ],
-   [
-    "Builds a Learning Culture",
-    "Regular retrieval signals that learning is cumulative, not disposable."
    ]
   ],
   "steps": [
@@ -6995,20 +6893,12 @@
     "Repeated, accurate rehearsal strengthens schema and makes recall automatic."
    ],
    [
-    "Reinforces Understanding",
-    "Applying recently taught ideas in similar contexts deepens connections and supports transfer."
-   ],
-   [
     "Frees Working Memory",
     "As knowledge becomes automatic, cognitive load decreases, allowing focus on higher-order thinking."
    ],
    [
     "Prevents Error-Learning",
     "Careful monitoring ensures students practise correct methods. When practice is neglected or poorly structured, students may rehearse mistakes that become long-term misconceptions."
-   ],
-   [
-    "Promotes Independence",
-    "Gradually withdrawing support builds self-regulation, and well-pitched tasks let students see effort turn into progress."
    ]
   ],
   "steps": [
@@ -7305,16 +7195,8 @@
     "Accurate, repeated practice consolidates knowledge and develops fluency, freeing up capacity for more complex thinking."
    ],
    [
-    "Prevents Overload",
-    "Tasks pitched at the right level reduce cognitive strain and sustain focus."
-   ],
-   [
     "Avoids Misconceptions",
     "Students practise what’s correct. With a high error rate, misconceptions can become embedded, making future tasks harder."
-   ],
-   [
-    "Enables Responsiveness",
-    "Real-time monitoring lets teachers adapt challenge and support, and keep learners in the optimal zone."
    ]
   ],
   "steps": [
@@ -7467,10 +7349,6 @@
    [
     "It Prepares Students for Independence",
     "Students who experience enough guided practice make fewer mistakes and feel more confident in seatwork and homework."
-   ],
-   [
-    "Effective Teachers Do More of It",
-    "They spend significantly more time on guided practice, combining short explanations with supervised work until success rates reach around 80%."
    ]
   ],
   "steps": [
@@ -7750,14 +7628,6 @@
    [
     "Surfaces Misconceptions",
     "Gathering responses from across the class reveals gaps in understanding early, before they become entrenched."
-   ],
-   [
-    "Builds Metacognition",
-    "Asking students to explain their reasoning encourages them to reflect on their thinking and problem-solving strategies."
-   ],
-   [
-    "Informs Next Steps",
-    "Responses provide real-time feedback, allowing teachers to make evidence-based decisions about whether to proceed, pause or reteach."
    ]
   ],
   "steps": [
@@ -7887,10 +7757,6 @@
    [
     "Error-Correction Happens Sooner",
     "Misconceptions surface quickly and can be addressed before they snowball."
-   ],
-   [
-    "Confidence Builds Gradually",
-    "Each success fuels the next, creating momentum for tackling bigger challenges."
    ]
   ],
   "steps": [
@@ -8022,10 +7888,6 @@
    [
     "It Reduces Cognitive Load",
     "Refreshing what’s already been learned frees up working memory for new ideas. Students aren’t searching for old knowledge at the same time as they’re trying to make sense of something new."
-   ],
-   [
-    "Connects Old and New",
-    "Review builds links from prior knowledge to the lesson ahead. Like warmed-up glue, it helps new learning bond securely, rather than sliding off shaky foundations."
    ],
    [
     "Surfaces Gaps Early",
@@ -8169,14 +8031,6 @@
    [
     "Supports Memory",
     "Frequent rehearsal strengthens recall and builds fluency through repetition."
-   ],
-   [
-    "Promotes Equity",
-    "Every voice is included in the learning process."
-   ],
-   [
-    "Maintains Pace",
-    "Quick responses keep lessons lively and attentive."
    ]
   ],
   "steps": [
@@ -8326,16 +8180,8 @@
     "It frames hesitation as a chance to try again, and turns it into retrieval practice."
    ],
    [
-    "Confidence",
-    "It builds success through supported second attempts."
-   ],
-   [
     "Resilience",
     "It normalises struggle as part of learning. Students learn best when participation is expected and mistakes are part of the process."
-   ],
-   [
-    "Attention",
-    "It strengthens listening to peers and teacher, because students need what they hear to respond."
    ]
   ],
   "steps": [
@@ -8481,10 +8327,6 @@
    [
     "They Enable Responsive Teaching",
     "Most importantly, they let you pivot quickly based on what the data reveals. If all students understood, move on. If none understood, reteach. If some understood, use techniques like model answers, RAG-marking or targeted groupings to support understanding."
-   ],
-   [
-    "They Sharpen Planning",
-    "Writing one or two questions that capture the core knowledge makes you decide what matters most in the lesson. What comes back then helps you plan your next steps with precision."
    ]
   ],
   "steps": [
@@ -8598,16 +8440,8 @@
     "It distributes processing across two pathways to prevent overload, and chunks complex ideas into manageable parts."
    ],
    [
-    "Makes Ideas Concrete",
-    "It translates abstract concepts into clear, visual representations."
-   ],
-   [
     "Models Expert Thinking",
     "It shows how to organise and connect information effectively."
-   ],
-   [
-    "Strengthens Recall",
-    "It encourages replication and rehearsal to deepen learning."
    ]
   ],
   "steps": [
@@ -8736,10 +8570,6 @@
    [
     "Promotes Independence and Confidence",
     "It encourages self-regulation by helping students develop an inner voice to guide problem-solving. Over time, they learn to talk themselves through challenges."
-   ],
-   [
-    "Reduces Cognitive Load",
-    "It helps to break down information, allowing students to process it gradually."
    ]
   ],
   "steps": [
@@ -8887,16 +8717,8 @@
     "Giving feedback requires students to internalise what ‘good’ looks like. Because the work isn’t their own, it’s easier to be honest and objective."
    ],
    [
-    "Encourages Ownership",
-    "Students take greater responsibility for their learning and begin to see themselves as capable of improvement."
-   ],
-   [
     "Helps the Giver Too",
     "Turning criteria into constructive feedback makes students’ own future work stronger. Dylan Wiliam describes peer assessment as a stepping stone to self-assessment."
-   ],
-   [
-    "Reduces Teacher Workload",
-    "Feedback doesn’t always need to come from the teacher. Structured peer critique can be just as effective."
    ]
   ],
   "steps": [
@@ -9027,10 +8849,6 @@
    ]
   ],
   "why": [
-   [
-    "Aim for Successful Responses",
-    "The goal of active participation is to maximise the number of successful responses, aiming for around 80% accuracy. That shows students are learning the material and are still being challenged."
-   ],
    [
     "It Strengthens Memory",
     "Getting students to write, say or do something provides opportunities to rehearse and consolidate information, strengthening long-term memory."
@@ -9188,10 +9006,6 @@
    [
     "More Students Think",
     "Students are less likely to stay silent, default to saying, <i>“I don’t know”</i> or panic and guess. Instead, they can construct a more thoughtful response and explain their reasoning."
-   ],
-   [
-    "It Protects Retrieval",
-    "Generating an answer to a question helps strengthen memory. When we rush the time students have to retrieve information, we effectively cut short a valuable learning opportunity."
    ],
    [
     "We Wait Less Than We Think",
@@ -9453,10 +9267,6 @@
     "It surfaces common strengths, misconceptions and recurring errors across the class, which informs planning and reteaching."
    ],
    [
-    "Models Excellence",
-    "It uses strong student work and live modelling to clarify what success looks like."
-   ],
-   [
     "Improves the Student, Not Just the Work",
     "Feedback should help students do a better job the next time they meet a similar task. If it only fixes the current piece, it hasn’t served its purpose."
    ]
@@ -9603,14 +9413,6 @@
     "Each option reflects a common misunderstanding, so a wrong answer tells you what to address."
    ],
    [
-    "Engages All Students",
-    "Everyone answers at the same time, then compares and justifies their choices."
-   ],
-   [
-    "Reveals Patterns in Thinking",
-    "It helps you spot trends across the class and catch errors early."
-   ],
-   [
     "Supports Responsive Teaching",
     "It informs whether to reteach or move forward, based on evidence rather than a hunch."
    ]
@@ -9748,20 +9550,12 @@
   ],
   "why": [
    [
-    "Teaches First, Questions Second",
-    "It ensures students respond to taught content, which gives everyone equal access to the learning."
-   ],
-   [
     "Activates Participation",
     "Every student engages in thinking, and structured rehearsal strengthens academic language."
    ],
    [
     "Catches Misconceptions Early",
     "It addresses errors before they spread. Rosenshine found that master teachers paused regularly to check, rather than waiting until the end."
-   ],
-   [
-    "Ensures Equity",
-    "Cold calling avoids asking the same students."
    ],
    [
     "Enables Real-Time Adjustment",
@@ -9907,10 +9701,6 @@
    [
     "It Builds Schema",
     "When students explain, they <i>select</i> prior knowledge, begin to <i>organise</i> it coherently, and <i>integrate</i> new ideas into their existing schema."
-   ],
-   [
-    "It Strengthens Expression",
-    "With timely feedback loops, this process strengthens both depth of understanding and fluency of expression."
    ],
    [
     "It Multiplies Voices",
@@ -10078,10 +9868,6 @@
    [
     "Strengthens Memory",
     "Frequent retrieval helps embed knowledge."
-   ],
-   [
-    "Guides Attention",
-    "Questions focus students on what matters most."
    ],
    [
     "Supports Responsive Teaching",
