@@ -3477,7 +3477,51 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/overt-vs-covert-retrieval.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/overt-vs-covert-retrieval.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/overt-vs-covert-retrieval.mp3",
+  "sides": [
+   [
+    "Overt",
+    [
+     [
+      "Produced, Not Just Felt",
+      "Students write it down, say it aloud, explain it to a partner or hold up a whiteboard."
+     ],
+     [
+      "Best for Complex Material",
+      "It suits definitions, multi-part explanations and connected concepts."
+     ],
+     [
+      "Visible",
+      "You can see a partial answer on the page or board."
+     ],
+     [
+      "Keeps Students Going",
+      "Each part they produce prompts the next."
+     ]
+    ]
+   ],
+   [
+    "Covert",
+    [
+     [
+      "Silent and Mental",
+      "Students think through the answer without a visible response."
+     ],
+     [
+      "Fine for Simple Material",
+      "Students retain just as much, in less time."
+     ],
+     [
+      "Hidden",
+      "A partial answer stays in the student’s head."
+     ],
+     [
+      "Easy to Stop Early",
+      "A feeling of knowing arrives before the full answer does."
+     ]
+    ]
+   ]
+  ]
  },
  {
   "id": "feedback-as-detective-work",
@@ -4550,8 +4594,50 @@
    "Behaviour leadership involves responding to student behaviour in ways that are clear, calm and consistent, while preserving relationships and keeping learning moving.",
    "The idea is that teachers guide students towards awareness, responsibility and self-regulation, rather than escalating conflict or relying on punishment."
   ],
-  "IS": [],
-  "NOT": [],
+  "IS": [
+   [
+    "Describing Behaviour Clearly",
+    ""
+   ],
+   [
+    "Giving Students Time to Comply",
+    ""
+   ],
+   [
+    "Defusing Challenges Calmly",
+    ""
+   ],
+   [
+    "Focusing on Primary Behaviour",
+    ""
+   ],
+   [
+    "Using Predictable Routines",
+    ""
+   ]
+  ],
+  "NOT": [
+   [
+    "Asking Confrontational Questions",
+    ""
+   ],
+   [
+    "Demanding Immediate Compliance",
+    ""
+   ],
+   [
+    "Engaging in Arguments or Debates",
+    ""
+   ],
+   [
+    "Reacting to Minor Secondary Behaviours",
+    ""
+   ],
+   [
+    "Relying on Emotional or Reactive Responses",
+    ""
+   ]
+  ],
   "why": [
    [
     "Attention Is Contagious",
