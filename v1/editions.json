@@ -5045,7 +5045,8 @@
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/adaptive-teaching.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/adaptive-teaching.mp3",
-  "pop": 5
+  "pop": 5,
+  "branded": true
  },
  {
   "id": "process-questions",
