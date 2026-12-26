@@ -3791,7 +3791,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/the-generation-effect.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/the-generation-effect.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/the-generation-effect.mp3",
+  "branded": true
  },
  {
   "id": "the-visualiser-the-complete-guide",
@@ -6275,7 +6276,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/circulation-actionable-feedback.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/circulation-actionable-feedback.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/circulation-actionable-feedback.mp3",
+  "branded": true
  },
  {
   "id": "signal-for-attention",
@@ -6688,7 +6690,8 @@
    ]
   ],
   "audio": false,
-  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/inclusive-communication.jpg"
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/inclusive-communication.jpg",
+  "branded": true
  },
  {
   "id": "weekly-monthly-review",
