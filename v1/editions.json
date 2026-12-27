@@ -4220,7 +4220,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/activating-prior-knowledge.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/activating-prior-knowledge.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/activating-prior-knowledge.mp3",
+  "off": true
  },
  {
   "id": "behavioural-leadership",
@@ -4487,7 +4488,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/everyone-together-anyone.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/everyone-together-anyone.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/everyone-together-anyone.mp3",
+  "off": true
  },
  {
   "id": "formative-action-loops",
@@ -4597,7 +4599,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/formative-action-loops.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/formative-action-loops.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/formative-action-loops.mp3",
+  "off": true
  },
  {
   "id": "explaining-with-precision",
@@ -4755,7 +4758,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/explaining-with-precision.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/explaining-with-precision.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/explaining-with-precision.mp3",
+  "off": true
  },
  {
   "id": "habits-of-attention",
@@ -5672,7 +5676,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/making-participation-safe.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/making-participation-safe.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/making-participation-safe.mp3",
+  "off": true
  },
  {
   "id": "retrieval-practice",
@@ -6849,7 +6854,8 @@
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/weekly-monthly-review.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/weekly-monthly-review.mp3",
-  "branded": true
+  "branded": true,
+  "off": true
  },
  {
   "id": "require-and-monitor-independent-practice",
@@ -6995,7 +7001,8 @@
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/require-and-monitor-independent-practice.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/require-and-monitor-independent-practice.mp3",
-  "branded": true
+  "branded": true,
+  "off": true
  },
  {
   "id": "provide-scaffolds-for-difficult-tasks",
@@ -7147,7 +7154,8 @@
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/provide-scaffolds-for-difficult-tasks.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/provide-scaffolds-for-difficult-tasks.mp3",
-  "branded": true
+  "branded": true,
+  "off": true
  },
  {
   "id": "obtain-a-high-success-rate",
@@ -7299,7 +7307,8 @@
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/obtain-a-high-success-rate.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/obtain-a-high-success-rate.mp3",
-  "branded": true
+  "branded": true,
+  "off": true
  },
  {
   "id": "guide-student-practice",
@@ -7438,7 +7447,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/guide-student-practice.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/guide-student-practice.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/guide-student-practice.mp3",
+  "off": true
  },
  {
   "id": "provide-models",
@@ -7578,7 +7588,8 @@
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/provide-models.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/provide-models.mp3",
-  "branded": true
+  "branded": true,
+  "off": true
  },
  {
   "id": "ask-a-large-number-of-questions",
@@ -7707,7 +7718,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/ask-a-large-number-of-questions.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/ask-a-large-number-of-questions.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/ask-a-large-number-of-questions.mp3",
+  "off": true
  },
  {
   "id": "small-steps",
@@ -7842,7 +7854,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/small-steps.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/small-steps.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/small-steps.mp3",
+  "off": true
  },
  {
   "id": "daily-review",
@@ -7981,7 +7994,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/daily-review.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/daily-review.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/daily-review.mp3",
+  "off": true
  },
  {
   "id": "choral-response",
@@ -8669,7 +8683,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/thinking-aloud.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/thinking-aloud.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/thinking-aloud.mp3",
+  "off": true
  },
  {
   "id": "peer-feedback",
@@ -8810,7 +8825,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/peer-feedback.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/peer-feedback.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/peer-feedback.mp3",
+  "off": true
  },
  {
   "id": "active-participation",
@@ -8960,7 +8976,8 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/active-participation.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/active-participation.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/active-participation.mp3",
+  "off": true
  },
  {
   "id": "wait-time",
@@ -9220,7 +9237,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/storytelling.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/storytelling.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/storytelling.mp3",
+  "off": true
  },
  {
   "id": "whole-class-feedback",
@@ -9655,7 +9673,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/checking-for-understanding-tapple.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/checking-for-understanding-tapple.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/checking-for-understanding-tapple.mp3",
+  "off": true
  },
  {
   "id": "turn-and-talk",
@@ -9967,6 +9986,7 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/equitable-questioning.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/equitable-questioning.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/equitable-questioning.mp3",
+  "off": true
  }
 ]
