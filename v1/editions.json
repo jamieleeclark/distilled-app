@@ -5220,7 +5220,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/process-questions.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/process-questions.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/process-questions.mp3",
+  "branded": true
  },
  {
   "id": "solid-entry-routines",
@@ -8329,7 +8330,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/second-chance.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/second-chance.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/second-chance.mp3",
+  "branded": true
  },
  {
   "id": "exit-tickets",
@@ -8444,7 +8446,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/exit-tickets.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/exit-tickets.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/exit-tickets.mp3",
+  "branded": true
  },
  {
   "id": "live-drawing",
@@ -8573,7 +8576,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/live-drawing.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/live-drawing.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/live-drawing.mp3",
+  "branded": true
  },
  {
   "id": "thinking-aloud",
@@ -9150,7 +9154,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/wait-time.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/wait-time.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/wait-time.mp3",
+  "branded": true
  },
  {
   "id": "storytelling",
@@ -9422,7 +9427,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/whole-class-feedback.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/whole-class-feedback.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/whole-class-feedback.mp3",
+  "branded": true
  },
  {
   "id": "hinge-questions",
@@ -9566,7 +9572,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/hinge-questions.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/hinge-questions.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/hinge-questions.mp3",
+  "branded": true
  },
  {
   "id": "checking-for-understanding-tapple",
@@ -9879,7 +9886,8 @@
   ],
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/turn-and-talk.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/turn-and-talk.mp3"
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/turn-and-talk.mp3",
+  "branded": true
  },
  {
   "id": "equitable-questioning",
