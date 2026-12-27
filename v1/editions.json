@@ -2592,50 +2592,56 @@
     "t": "Probe or Move On?",
     "p": "Decide whether the evidence is strong enough to continue or whether deeper questioning is needed.",
     "x": [
-     "A correct answer doesn't always indicate secure understanding. Students may guess, imitate a procedure or arrive at the correct answer for the wrong reason."
+     "When a student gives a correct answer, ask one more question before you move on: how did they get there, or why does it work? Listen for reasoning that would work on a different question too.",
+     "If the reasoning is sound, move on. If it’s shaky, ask a second student to explain, or show another example."
     ],
     "e": [
-     "A student gives the correct answer to a maths problem. Instead of moving on, the teacher asks, <i>\"Talk me through how you got there.\"</i> The explanation reveals a method that only works by coincidence on this particular question."
+     "<i>“That’s right. Talk me through how you got there.”</i>",
+     "The student’s method only works for this question, so the teacher gives the class a second one to test it."
     ]
    },
    {
     "t": "Where Is the Gap?",
     "p": "Identify the source of the learning gap before deciding how to respond.",
     "x": [
-     "Effective feedback depends on knowing where the difficulty actually sits — in the task, the process, or the student's self-regulation — not just on spotting the error."
+     "Before you respond to an error, work out what caused it. Did the student misread the task, lack the knowledge, use the wrong method, or rush and not check?",
+     "Ask a short question to find out what went wrong. Then aim your feedback at that cause, so the student knows what to work on."
     ],
     "e": [
-     "A student's essay conclusion doesn't follow from their evidence. Rather than writing <i>\"This doesn't work,\"</i> the teacher redirects to the process: <i>\"Check whether paragraph three actually supports this claim.\"</i>"
+     "An essay’s conclusion doesn’t follow from its evidence. <i>“Check whether paragraph three actually supports this claim.”</i>"
     ]
    },
    {
     "t": "Stay the Course or Pivot?",
     "p": "Decide whether the lesson should continue as planned or adapt to the evidence emerging from the classroom.",
     "x": [
-     "Responsive teaching means comparing what you expected against what students are actually showing you, and adjusting when the two no longer align."
+     "Decide before the lesson what you expect to see at a key point, such as most students answering correctly. When you reach it, compare what you see with what you expected.",
+     "If they match, carry on. If they don’t, pause and choose one change: explain it another way, show another example or give more practice."
     ],
     "e": [
-     "Midway through an explanation, several students appear disengaged. Rather than finishing it because it was planned, the teacher pauses to insert a quick mini-whiteboard check before deciding what to do next."
+     "Several students look lost halfway through an explanation. <i>“Let me pause there. On your boards: what have we worked out so far?”</i>"
     ]
    },
    {
     "t": "Whose Thinking Is Missing?",
     "p": "Decide whose understanding still needs to be made visible.",
     "x": [
-     "Attention isn't distributed evenly — habits and assumptions can mean the same students' thinking gets noticed while others' stays invisible."
+     "Halfway through a discussion, ask yourself who you haven’t heard from. Choose two or three students who haven’t spoken and find out what they’re thinking.",
+     "Listen in during paired talk, look at their written work, or call on them after thinking time. Keep a tick list if you tend to hear from the same few."
     ],
     "e": [
-     "During paired discussion, the teacher realises she has only heard from confident volunteers. Before moving on, she deliberately samples responses from students she has not yet heard from to build a more accurate picture of the class."
+     "<i>“I’ve heard from this side of the room. Take ten seconds to think. Then I’d like to hear from Sam and Aisha.”</i>"
     ]
    },
    {
     "t": "Did It Land?",
     "p": "Decide whether the response actually closed the gap it was meant to address.",
     "x": [
-     "A micro-decision isn't finished the moment you act on it — assuming a response worked without checking lets the same misconception resurface unnoticed."
+     "After you reteach something, set one new question on the same idea and ask everyone to answer it. Change the numbers or the context, so students can’t copy the last answer.",
+     "If most get it right, move on. If they don’t, try a different explanation instead of repeating the first one."
     ],
     "e": [
-     "After reteaching the sign-error step to the whole class, the teacher doesn't move straight to independent practice. She runs one more quick example on whiteboards to confirm the reteach actually landed before releasing students to work alone."
+     "<i>“Let’s see if that helped. Try this one on your boards, on your own. Show me in 3, 2, 1.”</i>"
     ]
    }
   ],
@@ -3716,51 +3722,57 @@
     "t": "Protect Generation Before Delivery",
     "p": "Ensure students attempt before they receive.",
     "x": [
-     "Slamecka &amp; Graf showed that the act of generating — even incorrectly — produces stronger memory than reading a correct answer. The struggle is not a precursor to learning. It is the learning."
+     "Start a new topic with a question students can attempt but probably won’t get fully right. Give them two minutes to write, sketch or explain a first idea on their own.",
+     "Then teach the content, and ask them to compare it with their first idea and correct it."
     ],
     "e": [
-     "Before teaching photosynthesis, ask: <i>“How do you think plants make food if they cannot eat?”</i> Students sketch or explain their thinking first. Only then is the formal explanation introduced."
+     "<b>Before teaching photosynthesis:</b> <i>“How do you think plants make food if they can’t eat? Sketch your idea.”</i>",
+     "<b>Afterwards:</b> <i>“Go back to your sketch. What would you change?”</i>"
     ]
    },
    {
     "t": "Use Retrieval Before Re-exposure",
     "p": "Make students generate before they receive information again.",
     "x": [
-     "Bertsch et al’s meta-analysis of 86 studies confirmed that self-generated information is remembered significantly better than read information. The implication is not about handout format — it is about sequence. Before revisiting material, ask students to retrieve it first."
+     "Ask students to write what they can remember before they reread notes, watch a recap or look at a model. Keep their notes closed for this part.",
+     "Then hand back the notes and ask them to add what they missed in a different colour. The gaps show them what to study."
     ],
     "e": [
-     "Before handing back a practice essay, students first write everything they can remember about the success criteria and topic from memory. Only afterwards do they reread notes, teacher feedback, or model responses."
+     "Before handing back a practice essay: <i>“Write down everything you remember about the success criteria. Then we’ll look at your feedback.”</i>"
     ]
    },
    {
     "t": "Distinguish Offloading from Outsourcing",
     "p": "Keep AI as a tool that supports thinking, not replaces it.",
     "x": [
-     "Kirschner draws a hard line: offloading — notes, diagrams, working on paper — frees working memory while keeping the student as the thinker. Outsourcing — asking AI to explain or produce — transfers the thinking entirely. Design tasks accordingly."
+     "Look at each step of a task and decide which part is the thinking you want students to do. Keep that part for them. Let tools or notes help with the rest.",
+     "Tell students where the line is before they start, and say why."
     ],
     "e": [
-     "<b>Offloading:</b> students use a planning scaffold, formula sheet, or mind map while solving a problem themselves.",
-     "<b>Outsourcing:</b> students ask AI to <i>“write my explanation of the water cycle”</i> and submit ideas they never generated."
+     "<b>Offloading:</b> <i>“You can use the formula sheet and a planning grid.”</i>",
+     "<b>Outsourcing:</b> <i>“Don’t ask AI to write the explanation. Explaining it is how you’ll learn it.”</i>"
     ]
    },
    {
     "t": "Make Note-Taking a Generative Act",
     "p": "Ensure the process of constructing notes is not bypassed.",
     "x": [
-     "Hendrick argues that deep note-taking improves comprehension because it forces students to reformulate material in their own words — the construction of notes is itself the learning event. AI-generated summaries remove that activity entirely, leaving students with a product they did not build."
+     "Teach a section with pens down. Then pause and give students two minutes to write the main points in their own words, from memory.",
+     "Show your version and ask them to check it against theirs, adding anything important they left out."
     ],
     "e": [
-     "After a lesson, students close their books and reconstruct the main ideas from memory in their own words before checking against their notes. The reconstruction attempt is the learning event."
+     "<i>“Pens down while I explain. In a moment you’ll write the three main points without looking at the board.”</i>"
     ]
    },
    {
     "t": "Design Tasks Where the Process Cannot be Outsourced",
     "p": "Ensure production activities retain their learning function.",
     "x": [
-     "Hendrick &amp; James argue that writing is thinking — the act of retrieving, wrestling with syntax, and organising logic forges understanding. When AI produces the text, the student possesses the answer but not the understanding. Protect tasks where the making is the point."
+     "Choose tasks where you can see the thinking happen. Ask students to explain aloud, plan by hand in class, or talk you through their choices.",
+     "If a written piece will be finished at home, have students do the planning and a first paragraph with you."
     ],
     "e": [
-     "Instead of <i>“Write a paragraph on volcanoes,”</i> first ask students to explain volcanic eruptions live to a partner using only a blank diagram. The explanation process forces retrieval, organisation, and generation in real time."
+     "Instead of <i>“Write a paragraph on volcanoes,”</i> try: <i>“Explain to your partner how a volcano erupts, using only this blank diagram.”</i>"
     ]
    }
   ],
@@ -4975,50 +4987,58 @@
     "t": "Start with a Shared, Ambitious Goal",
     "p": "Keep expectations high and avoid fragmenting the curriculum.",
     "x": [
-     "All students work towards the same core learning objective, even if the support they receive differs."
+     "Write one learning goal for the whole class and say it aloud at the start. Keep it the same for everyone. Plan for differences in the support students get along the way, such as a diagram, a word list or a worked example, and avoid setting an easier task for some.",
+     "Before the lesson, write down what a strong answer looks like, so you know what every student is working towards."
     ],
     "e": [
-     "<i>“Today we are all explaining how evaporation happens.”</i>"
+     "<i>“Today we are all explaining how evaporation happens. By the end, everyone will be able to say what the particles are doing.”</i>"
     ]
    },
    {
     "t": "Anticipate Likely Barriers",
     "p": "Plan support without lowering challenge.",
     "x": [
-     "Identify where students might struggle and prepare scaffolds that help them access the same learning."
+     "Work through the task yourself as a student would. Mark the two or three places where students are most likely to get stuck: an unfamiliar word, a missing piece of knowledge or a step that’s easy to skip.",
+     "Prepare one support for each. Keep them to hand and offer them when they’re needed."
     ],
     "e": [
-     "Pre-teach key vocabulary, provide a model answer, prepare a labelled diagram etc."
+     "<b>Barrier:</b> students mix up evaporation and boiling. Support: a labelled diagram of each.",
+     "<b>Barrier:</b> students can’t start their explanation. Support: <i>“The particles at the surface…”</i>"
     ]
    },
    {
     "t": "Check for Understanding Frequently",
     "p": "Gather evidence to guide adaptation.",
     "x": [
-     "Circulate regularly and use whole-class checks to see who is secure, who is unsure, and where misconceptions are forming."
+     "Plan two or three points in the lesson where every student has to show you their thinking. Use mini-whiteboards, or circulate with one thing to look for.",
+     "Sort what you see into three groups: secure, nearly there and stuck. What you do next depends on which group is biggest."
     ],
     "e": [
-     "Mini-whiteboards: <i>“What happens to the particles during evaporation?”</i>"
+     "<b>Mini-whiteboards:</b> <i>“What happens to the particles during evaporation? One sentence. Show me in 3, 2, 1.”</i>"
     ]
    },
    {
     "t": "Apply a Microadaptation in Response to Evidence",
     "p": "Adjust support in the moment.",
     "x": [
-     "Respond to what students show you by tweaking scaffolds, explanations, or representations — not the learning goal."
+     "Make one small change based on what you’ve just seen, and keep the goal the same. If a few students are stuck, go to them with a prompt or a sentence stem. If most are stuck, stop the class and explain it another way.",
+     "Then ask a similar question to see whether the change helped."
     ],
     "e": [
-     "<i>“Start with this sentence stem…” / “Use the diagram to help structure your explanation.”</i>"
+     "<b>A few students:</b> <i>“Start with this sentence stem…”</i>",
+     "<b>The whole class:</b> <i>“Lots of us are stuck on this part. Let me show you with a drawing instead.”</i>"
     ]
    },
    {
     "t": "Fade Support and Revisit Learning",
     "p": "Build independence over time.",
     "x": [
-     "Closely monitor students and gradually remove scaffolds as confidence grows. Revisit tricky concepts later using new examples."
+     "Take one support away as soon as students succeed with it, and ask them to try a similar task without it. Remove supports one at a time, so you can see which ones are still needed.",
+     "Come back to anything that was shaky in a later lesson, using a new example."
     ],
     "e": [
-     "<i>“Try it again without the prompt.”</i> / Reteach the concept next lesson using a different representation."
+     "<i>“That works well. Cover the sentence stem and try the next one without it.”</i>",
+     "<b>A later lesson:</b> <i>“Last week we explained evaporation using a puddle. Now explain why wet hair dries.”</i>"
     ]
    }
   ],
@@ -5738,63 +5758,71 @@
     "t": "Teach Before You Retrieve",
     "p": "Ensure there is something to retrieve.",
     "x": [
-     "Retrieval strengthens existing memory traces; it cannot create understanding. Students must receive clear explanation, modelling, and initial guidance before retrieval begins."
+     "Explain and model the new content fully before you ask students to recall it. Check that they understand it with a quick question while the example is still visible.",
+     "Leave a gap before the first retrieval, even if it’s only until the end of the lesson. If most students can’t answer, teach it again before you quiz them."
     ],
     "e": [
-     "<i>“Watch how this works first. We’ll come back and retrieve it shortly.”</i>"
+     "<i>“Watch how this works first. We’ll come back at the end and see what you can remember without your notes.”</i>"
     ]
    },
    {
     "t": "Build in Processing Before Recall",
     "p": "Support encoding before effortful retrieval.",
     "x": [
-     "Students need time to read, listen, discuss, or practise with support so knowledge enters long-term memory before notes are removed."
+     "Give students a few minutes to work with the new content while their notes are open. Ask them to summarise it, explain it to a partner or complete an example with support.",
+     "Then close the books and ask for the same thing from memory."
     ],
     "e": [
-     "<i>“With your notes open, summarise the three key steps in your own words.”</i>",
-     "<i>“Rehearse the three key steps by explaining them to your partner.”</i>"
+     "<b>Notes open:</b> <i>“Write the three key steps in your own words.”</i>",
+     "<b>Notes closed:</b> <i>“Now explain those three steps to your partner without looking.”</i>"
     ]
    },
    {
     "t": "Retrieve Curriculum-Critical Knowledge",
     "p": "Ensure retrieval strengthens what matters most.",
     "x": [
-     "Retrieval amplifies whatever is recalled, so questions must target core knowledge and learning goals, not surface details or trivia."
+     "List the five to ten things students must still know at the end of the topic. Write your retrieval questions from that list.",
+     "Check each question by asking whether students will need the answer in later lessons. If they won’t, leave it out."
     ],
     "e": [
-     "<i>“Retrieve the order of the atomic models — not the years they were proposed.”</i>"
+     "<b>Keep:</b> <i>“Put the atomic models in order.”</i>",
+     "<b>Leave out:</b> <i>“What year was each one proposed?”</i>"
     ]
    },
    {
     "t": "Match Retrieval to Knowledge Type",
     "p": "Avoid demanding construction too early.",
     "x": [
-     "Retrieval works best for discrete facts, features, steps, and vocabulary. Complex explanations should be built later from retrieved components."
+     "Use short questions with clear answers for facts, terms and the order of steps. Save longer explanations until students can recall the parts that go into them.",
+     "When you’re ready for a longer answer, ask for the parts first, then ask students to join them together."
     ],
     "e": [
-     "<i>“Which model came after Thomson’s?”</i> rather than <i>“Explain how atomic theory evolved.”</i>"
+     "<b>First:</b> <i>“Which model came after Thomson’s?” “What did Rutherford find?”</i>",
+     "<b>Then:</b> <i>“Use both answers to explain why the model changed.”</i>"
     ]
    },
    {
     "t": "Adjust Effort Level and Fade Support",
     "p": "Create productive difficulty without overload.",
     "x": [
-     "Start with cues or partial prompts to ensure successful retrieval, then gradually remove support as knowledge becomes more secure."
+     "Start with enough help for most students to get it right, such as a first letter, a word bank or a partly labelled diagram. Next time, give less help. Later, give none.",
+     "If most students get it wrong, bring some of the help back. If everyone gets it right quickly, take more away."
     ],
     "e": [
-     "<b>First:</b> label a provided diagram.",
-     "<b>Next:</b> label without prompts.",
-     "<b>Later:</b> draw and label from memory."
+     "<b>First:</b> label the diagram using a word bank.",
+     "<b>Next:</b> label it without the word bank.",
+     "<b>Later:</b> draw and label it from memory."
     ]
    },
    {
     "t": "Space, Revisit, and Respond",
     "p": "Build durable learning over time.",
     "x": [
-     "Retrieval must return across lessons and units. Student responses should guide reteaching, clarification, or adjustment rather than judgement."
+     "Bring each topic back several times, a little further apart each time. A simple mix is two questions from last week and one from last term.",
+     "Look at which question most students missed, and teach that part again before you move on."
     ],
     "e": [
-     "<i>“Two questions from last week, one from last term — then we’ll address any gaps.”</i>"
+     "<i>“Two questions from last week, one from last term. Hands up if question three was the hardest. Let’s go through it together.”</i>"
     ]
    }
   ],
@@ -8056,71 +8084,81 @@
     "t": "Set Clear Cues",
     "p": "Signal exactly when and how students should respond so there’s no confusion.",
     "x": [
-     "Use consistent verbal or non-verbal cues to make the routine predictable and crisp. The class should never have to guess when to answer."
+     "Choose one cue and use it every time, such as a countdown with a hand signal. Teach it before you need it: show it, practise it twice with something easy, and tell students to answer on the signal and not before.",
+     "Leave a short pause before the cue, so everyone has time to think."
     ],
     "e": [
-     "<i>“I say, you say.” / “Together in 3, 2, 1…”</i> (with a hand gesture)."
+     "<i>“When my hand drops, we all answer together. Let’s practise. What day is it? … 3, 2, 1.”</i>"
     ]
    },
    {
     "t": "Model the Response",
     "p": "Ensure students know the correct pronunciation, phrasing, or structure before answering.",
     "x": [
-     "Provide a clear model so students can succeed with accuracy."
+     "Model the word or phrase yourself first, clearly and at the speed you want to hear. Break a long word into parts, then put it back together.",
+     "Say it with the class once. Then drop out, so they say it without you."
     ],
     "e": [
-     "<i>“Listen: ar-chives. Now with me: archives.”</i>"
+     "<i>“Listen: pho-to-syn-the-sis. With me: photosynthesis. Now you.”</i>"
     ]
    },
    {
     "t": "Get a Unison Response",
     "p": "Maximise participation and ensure everyone answers together.",
     "x": [
-     "Expect 100% of voices and reset if responses aren’t in sync."
+     "Ask something with one short, correct answer, so every voice can match. Give the cue, then listen for students who come in late or stay quiet.",
+     "If the answer is ragged, reset calmly and do it again until everyone answers together."
     ],
     "e": [
-     "<i>“Everyone this time—3, 2, 1… States of matter.”</i>",
-     "<i>If staggered: “We answer after 1, not before. Let’s try again—3, 2, 1…”</i>"
+     "<i>“The three states of matter are… 3, 2, 1.”</i>",
+     "<b>If it’s staggered:</b> <i>“We answer after 1, not before. Again. 3, 2, 1.”</i>"
     ]
    },
    {
     "t": "Keep it Pacy",
     "p": "Maintain lesson flow and student attention.",
     "x": [
-     "Keep responses short and sharp (a few seconds max) and move straight back into teaching."
+     "Keep each answer to a few words and each burst to three or four questions, then carry on teaching. Have the questions ready, so there’s no gap between them.",
+     "Use it to fix key terms and facts in place. Switch to another method when you want students to explain."
     ],
     "e": [
-     "<i>“Great—photosynthesis. Now, let’s apply that in a sentence…”</i>"
+     "<i>“Plants make food by… photosynthesis. They take in… carbon dioxide. They give out… oxygen. Good. Now let’s use those words in a sentence.”</i>"
     ]
    },
    {
     "t": "Check for Understanding",
     "p": "Reveal misconceptions and strengthen recall.",
     "x": [
-     "If errors occur, reteach briefly and cue the class to try again (aim for 80% success rate)."
+     "Listen for wrong answers as well as volume. If you hear more than one answer, stop, explain the difference and ask again.",
+     "Some students can follow the crowd, so check a few on their own afterwards."
     ],
     "e": [
-     "<i>“Most of you got it—it’s evaporation, not condensation. Let’s try again: 3, 2, 1—evaporation.”</i>"
+     "<i>“I heard two answers. It’s evaporation, because the liquid is becoming a gas. Again: 3, 2, 1.”</i>",
+     "<b>Then:</b> <i>“Priya, what do we call it when a liquid becomes a gas?”</i>"
     ]
    },
    {
     "t": "Provide Immediate Feedback",
     "p": "Correct misconceptions straight away and secure accuracy.",
     "x": [
-     "Acknowledge effort and encourage growth."
+     "Respond straight after each answer. If it’s right, say so in a word or two and move on. If it’s wrong, give the correct answer, have the class say it, then ask the question again.",
+     "Come back to anything they got wrong a few minutes later."
     ],
     "e": [
-     "<i>“Great—you picked up on the key idea. Next time, try adding an example from the text.”</i>"
+     "<b>Right:</b> <i>“Yes. Osmosis.”</i>",
+     "<b>Wrong:</b> <i>“It’s osmosis. Say it with me: osmosis. So, what’s it called when water moves across a membrane? 3, 2, 1.”</i>"
     ]
    },
    {
     "t": "Reinforce 100% Participation",
     "p": "Show that every voice matters and keep all students accountable.",
     "x": [
-     "Use non-verbal cues, proximity, and positive reinforcement to ensure full class response."
+     "Stand where you can see every face, and look along each row as the class answers. If some students aren’t joining in, move closer, look towards them and run it again.",
+     "Tell the class when everyone took part. If the same student stays quiet, speak to them privately to find out why."
     ],
     "e": [
-     "<i>“That was every single voice—brilliant.” / “I need to hear everyone—again in 3, 2, 1.”</i>"
+     "<i>“That was every voice. Thank you.”</i>",
+     "<i>“I need to hear everyone. Again, in 3, 2, 1.”</i>"
     ]
    }
   ],
