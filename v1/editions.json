@@ -563,6 +563,144 @@
   "pop": 2
  },
  {
+  "id": "memory-is-the-residue-of-thought",
+  "t": "Memory is the Residue of Thought",
+  "d": "2026-11-19",
+  "sub": "How to Plan for What Students Will Think About",
+  "tags": [
+   "Memory",
+   "Planning"
+  ],
+  "idea": "Students remember what they think about, so plan lessons where thinking about the content is hard to avoid.",
+  "what": [
+   "By Brett Benson. At its core, cognitive scientist Daniel Willingham’s idea is simple: we remember what we think about, not merely what we see, hear or do. Willingham gives the example of a class who baked biscuits during a unit on the Underground Railroad, since biscuits were a staple food for people escaping slavery. Students probably spent about 40 seconds thinking about that connection and 40 minutes thinking about measuring flour. Guess what they remembered most?"
+  ],
+  "IS": [
+   [
+    "Thinking-Driven",
+    "What students think about is what they remember, right down to the specific details their thinking focuses on."
+   ],
+   [
+    "Individual",
+    "Prior knowledge and interests shape what each student focuses on, so no two students walk away with identical memories."
+   ],
+   [
+    "Designable",
+    "You can plan for it by designing tasks where thinking about the meaning is hard to avoid."
+   ]
+  ],
+  "NOT": [
+   [
+    "Activity or Artefact",
+    "Being busy, or finishing a beautiful product, doesn’t mean anyone thought hard about the content."
+   ],
+   [
+    "Engagement Theatre",
+    "Lively conversation and collaboration can look great while hiding shallow, off-task thinking."
+   ],
+   [
+    "Trying Harder to Remember",
+    "“Memorise this” doesn’t work, because students don’t know what to do to make something memorable."
+   ]
+  ],
+  "why": [
+   [
+    "It Sharpens Planning",
+    "Willingham argues that reviewing each lesson plan in terms of what students are likely to think about may be the single most useful idea cognitive psychology has to offer teachers."
+   ],
+   [
+    "Unnecessary Details Compete",
+    "When seductive details or elaborate structures compete for attention, they risk becoming the focus of students’ thinking. Asked to draw a plot diagram with pictures, Willingham’s nephew thought very little about how the elements connected and a great deal about drawing good pictures."
+   ],
+   [
+    "Thinking Should Match the Goal",
+    "Activities should prepare students to think about the content in the same way they will be expected to think about it later, whether that means explaining cause and effect, comparing examples or applying knowledge in a new context."
+   ]
+  ],
+  "steps": [
+   {
+    "t": "Name the Target Details",
+    "p": "Know exactly what you want remembered before you plan anything else.",
+    "x": [
+     "Before choosing any learning activities, write down the exact target details students need to know and remember. Then choose every prompt, question and technique to point at those details."
+    ],
+    "e": [
+     "<i>“For this story (Seven Blind Mice), I want them to remember the colours of the mice and what each one thought the Something was.”</i>"
+    ]
+   },
+   {
+    "t": "Run the Thinking Test",
+    "p": "Spot the seductive details before your students spend time thinking about them.",
+    "x": [
+     "For any task, ask yourself: what will they actually be thinking about? Not doing, thinking. If the honest answer is layout, colouring or who’s doing what, rework the task until the content is the only thing to think about. Make it unavoidable."
+    ],
+    "e": [
+     "Instead of asking students to draw their favourite mouse: <i>“Match each mouse’s colour to what it thought the Something was, and explain how each mouse’s limited perspective shaped its conclusion.”</i>"
+    ]
+   },
+   {
+    "t": "Make Thinking Overt",
+    "p": "Get everyone thinking about the target details, not just the eager hands and minds.",
+    "x": [
+     "Use techniques with high rates of thinking and participation where nobody can quietly check out: call and response, turn and talk, Stop and Jot, think-pair-share, mini-whiteboards, cold call and hinge questions."
+    ],
+    "e": [
+     "Call and response: <i>“What did the green mouse think the Something was?” “A snake!”</i>",
+     "Mini-whiteboards: <i>“Rank each mouse’s observation from most to least accurate. Write it, hold it up.”</i>"
+    ]
+   },
+   {
+    "t": "Pick a Visible Thinking Routine",
+    "p": "Make meaningful thinking unavoidable and easy to see.",
+    "x": [
+     "Match a Harvard Project Zero thinking routine to your goal: Compass Points to summarise, Circle of Viewpoints to analyse, 3-2-1 Bridge to synthesise, Claim-Support-Question to evaluate. Introduce it, let students write quietly first, then share in pairs, on whiteboards and by cold call."
+    ],
+    "e": [
+     "<i>“Today we’re using Claim-Support-Question to build an argument: The ____ mouse was the most blind. The ____ mouse was the least blind. Write your claims, your support, and one question you still have.”</i>"
+    ]
+   },
+   {
+    "t": "Bring It Back Tomorrow, Then Tell Them Why",
+    "p": "Check the memory and teach students how memory works.",
+    "x": [
+     "Open the next lesson with a Do Now that asks students to retrieve the target details from memory, and keep revisiting them in the weeks after. Next-day retrieval is the real test of a lesson’s effectiveness."
+    ],
+    "e": [
+     "Do Now: <i>“Write the colours and what each mouse mistook the Something for.”</i>",
+     "Afterwards: <i>“You talked, wrote and answered together. You remember it because you thought about it.”</i>"
+    ]
+   }
+  ],
+  "refs": [
+   [
+    "Willingham (2009)",
+    "Why Don’t Students Like School?",
+    "Jossey-Bass",
+    ""
+   ],
+   [
+    "Ruiz Martín (2024)",
+    "How Do We Learn? A Scientific Approach to Learning and Teaching",
+    "Jossey-Bass",
+    ""
+   ]
+  ],
+  "q": [
+   [
+    "What does “beware of the biscuit” mean?",
+    "If students think more about the activity than the content, the activity is what they will remember."
+   ],
+   [
+    "What question does the Thinking Test ask?",
+    "What will students actually be thinking about? Not what will they be doing."
+   ]
+  ],
+  "audio": true,
+  "branded": true,
+  "img": "https://jamieleeclark.github.io/distilled-app/v1/img/memory-is-the-residue-of-thought.jpg",
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/memory-is-the-residue-of-thought.mp3"
+ },
+ {
   "id": "teaching-for-attention",
   "t": "Teaching for Attention",
   "d": "2026-11-12",
