@@ -4882,7 +4882,7 @@
     "https://doi.org/10.1207/s15326985ep4102_1"
    ],
    [
-    "Tharby",
+    "Tharby (2018)",
     "How to Explain Absolutely Anything to Absolutely Anyone",
     "Book",
     ""
@@ -4908,8 +4908,7 @@
   "audio": true,
   "branded": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/explaining-with-precision.jpg",
-  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/explaining-with-precision.mp3",
-  "off": true
+  "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/explaining-with-precision.mp3"
  },
  {
   "id": "habits-of-attention",
@@ -7083,7 +7082,7 @@
     "t": "Prepare for Success",
     "p": "Ensure students are ready before moving to independence.",
     "x": [
-     "Check for understanding during guided practice and aim for around 80 % accuracy before releasing students. Readiness prevents error-practice and builds confidence."
+     "Check for understanding during guided practice and aim for around 80% accuracy before releasing students. Readiness prevents error-practice and builds confidence."
     ],
     "e": [
      "<i>“We’ve completed a few together — now try this next one on your own using the same process.”</i>"
@@ -7168,8 +7167,7 @@
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/require-and-monitor-independent-practice.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/require-and-monitor-independent-practice.mp3",
-  "branded": true,
-  "off": true
+  "branded": true
  },
  {
   "id": "provide-scaffolds-for-difficult-tasks",
@@ -7321,8 +7319,7 @@
   "audio": true,
   "img": "https://jamieleeclark.github.io/distilled-app/v1/img/provide-scaffolds-for-difficult-tasks.jpg",
   "audioUrl": "https://jamieleeclark.github.io/distilled-app/v1/audio/provide-scaffolds-for-difficult-tasks.mp3",
-  "branded": true,
-  "off": true
+  "branded": true
  },
  {
   "id": "obtain-a-high-success-rate",
