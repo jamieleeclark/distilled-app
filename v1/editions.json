@@ -6765,22 +6765,48 @@
   ],
   "idea": "Clear, calm and predictable language helps autistic students take part, and it helps everyone else too.",
   "what": [
-   "By Martin Ferguson. At its core, communication with autistic children means adapting our language and interaction style to reduce confusion and anxiety, and to create clarity and mutual understanding. Autism is a neurological difference that affects how individuals process language, social cues and sensory input. In simple terms, think of it as creating an even playing field where language is clear, direct, and predictable."
+   "By Martin Ferguson. At its core, communication with autistic children means adapting our language and interaction style to reduce confusion and anxiety, and to create clarity and mutual understanding. Autism is a neurological difference that affects how individuals process language, social cues and sensory input. This doesn’t mean autistic children lack social skills. They have different social skills that need to be respected and understood."
   ],
-  "IS": [],
-  "NOT": [],
+  "IS": [
+   [
+    "Clear and Concrete",
+    "Words, questions and directions leave little room for confusion."
+   ],
+   [
+    "Unhurried",
+    "Pauses of at least ten seconds give students time to think and respond."
+   ],
+   [
+    "Supported by Visuals",
+    "Symbols, images or schedules reinforce spoken language."
+   ]
+  ],
+  "NOT": [
+   [
+    "Fixing the Student",
+    "It’s our communication that changes, not the child."
+   ],
+   [
+    "Vague Language",
+    "“Later” means less than “Thursday at 10 am”."
+   ],
+   [
+    "Polite Compliance",
+    "A nod doesn’t mean that a student has understood."
+   ]
+  ],
   "why": [
    [
     "Miscommunication",
-    "When language is unclear, it can lead to frustration, confusion, and isolation for autistic students."
+    "When language is unclear, it can lead to frustration, confusion and isolation for autistic students. Masking to cope with it is exhausting, and takes up working memory too."
    ],
    [
     "Inclusive Communication",
-    "By adapting language, we unlock participation and learning potential for every student."
+    "By adapting language, we unlock participation and learning potential for every student. When teachers slow down and avoid idioms, students feel less anxious and more able to engage."
    ],
    [
     "Respecting Differences",
-    "When we value diverse communication styles, we build belonging, confidence, and wellbeing."
+    "When we value diverse communication styles, we build belonging, confidence and wellbeing."
    ]
   ],
   "steps": [
@@ -6788,7 +6814,7 @@
     "t": "Slow Down and Pause",
     "p": "Give students extra time to process and respond.",
     "x": [
-     "Slowing speech and allowing silence reduces overwhelm and supports comprehension."
+     "Slowing speech and allowing silence reduces overwhelm and supports comprehension. In discussions, aim for a pause of at least ten seconds."
     ],
     "e": [
      "After asking a question, silently count to ten before prompting again."
@@ -6798,7 +6824,7 @@
     "t": "Use Short, Direct Instructions",
     "p": "Reduce confusion and make expectations explicit.",
     "x": [
-     "Keep directions concise and concrete so students know exactly what to do."
+     "Keep directions concise and concrete so students know exactly what to do. The same goes for feedback: <i>“Add one more example and explain why it supports your point”</i> is clearer than <i>“needs more depth”</i>."
     ],
     "e": [
      "Say, “<i>Write three sentences explaining the main idea,”</i> instead of, <i>“Can you expand on that a bit more?”</i>"
@@ -6808,7 +6834,7 @@
     "t": "Limit Idioms and Ambiguous Phrases",
     "p": "Make language predictable and easy to interpret.",
     "x": [
-     "Avoid figurative or abstract expressions that may cause misunderstanding."
+     "Avoid figurative or abstract expressions that may cause misunderstanding. Swap vague time expressions like <i>“later”</i> for something specific."
     ],
     "e": [
      "Replace <i>“Hit the ground running”</i> with <i>“Start your work straight away.”</i>"
@@ -6818,7 +6844,7 @@
     "t": "Add Visual Supports",
     "p": "Reinforce spoken instructions and aid memory.",
     "x": [
-     "Use visuals, colour cues, or schedules to strengthen understanding and recall."
+     "Use visuals, colour cues, or schedules to strengthen understanding and recall. You could also agree visual cues for <i>“I need a break”</i> or <i>“I’m ready to talk”</i>."
     ],
     "e": [
      "Use colour-coded timetables, icons, or cue cards alongside verbal directions."
@@ -6828,7 +6854,7 @@
     "t": "Check Understanding Gently",
     "p": "Ensure clarity without creating pressure.",
     "x": [
-     "Use calm, open questions to confirm understanding and encourage self-checking. WIN stands for Wonder, Imagine, Notice: three gentle ways to start, such as <i>“I wonder if you’re finding this topic challenging?”</i>"
+     "Use calm, open questions to confirm understanding and encourage self-checking. The Language of WIN (Wonder, Imagine, Notice) helps here: <i>“I wonder if you’re finding this topic challenging?”</i>"
     ],
     "e": [
      "Ask, <i>“What’s your next step?”</i> instead of <i>“Do you understand?”</i>"
