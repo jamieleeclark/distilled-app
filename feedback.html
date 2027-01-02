@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Feedback from a visit | DistillED Teach</title><meta property="og:title" content="Feedback from a visit"><meta property="og:description" content="Two short questions, for a colleague who has visited a lesson."><meta property="og:site_name" content="DistillED Teach">
+<style>
+:root{--bg:#fff;--ink:#19273a;--dim:#526071;--soft:#e7f4f0;--line:#d5e2df;--key:#0f7560;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#111b29;--ink:#f2f7f6;--dim:#aebbc8;--soft:#1d3140;--line:#2d4152;--key:#5fd0b6;--card:#1a2838}}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Georgia,serif;-webkit-text-size-adjust:100%}
+main{max-width:34rem;margin:0 auto;padding:28px 20px 48px}h1,h2,label,.s,button,.who{font-family:"Helvetica Neue",Inter,Arial,sans-serif}
+h1{font-size:25px;line-height:1.2;letter-spacing:-.02em;margin:0 0 18px}.who{display:flex;gap:14px;align-items:center}.dot{width:52px;height:52px;border-radius:50%;background:#138971;color:#fff;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center;flex:none}
+.s{display:block;font-weight:700;font-size:14px;line-height:1.35;color:var(--key)}.who b{display:block;font-size:17px;line-height:1.25;margin-top:2px}
+.ask{background:#19273a;color:#fff;border-radius:22px;padding:18px 22px;margin:18px 0 4px}@media(prefers-color-scheme:dark){.ask{background:#1a2838;border:1px solid var(--line)}}.ask .s{color:#5fd0b6}.ask b{display:block;font:700 20px/1.3 "Helvetica Neue",Inter,Arial,sans-serif;margin-top:4px;overflow-wrap:anywhere}
+label{display:block;font-weight:700;font-size:15px;margin:22px 0 8px}textarea,input{width:100%;font:17px/1.4 Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:block;resize:vertical}textarea::placeholder{color:var(--dim);opacity:1}:focus-visible{outline:3px solid #138971;outline-offset:2px}
+.hint{font-size:15px;line-height:1.5;color:var(--dim);margin:16px 0}button,.go{display:block;width:100%;border:0;border-radius:12px;background:#138971;color:#fff;font:700 17px/1.2 "Helvetica Neue",Inter,Arial,sans-serif;padding:16px;cursor:pointer;text-align:center;text-decoration:none}
+.card{border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:18px;background:var(--card)}.card .top{background:var(--soft);padding:14px 22px}.card p{margin:2px 0 0}.card .in{padding:18px 22px 22px;font-size:20px;white-space:pre-wrap;overflow-wrap:anywhere}.try{margin-top:14px}.try b{font-size:18px;white-space:pre-wrap}
+.logo{display:block;width:104px;height:auto;margin:34px auto 0}.w{display:none}@media(prefers-color-scheme:dark){.b{display:none}.w{display:block}}
+</style></head><body><main>
+<section id="ask" hidden>
+<h1 id="hi">Thanks for visiting</h1>
+<div class="who"><span class="dot" aria-hidden="true"></span><div><span class="s" id="by"></span><b id="step"></b></div></div>
+<div class="ask" id="lookbox"><span class="s" id="lookby"></span><b id="look"></b></div>
+<form id="f" novalidate><label for="saw">What did you see?</label><textarea id="saw" rows="4" maxlength="600" placeholder="e.g. Everyone wrote an answer before you called on anyone."></textarea>
+<label for="next">One thing to try next (optional)</label><textarea id="next" rows="2" maxlength="200" placeholder="e.g. Stand at the back while they write."></textarea>
+<div id="namebox"><label for="name">Your name</label><input id="name" maxlength="60" autocomplete="name"></div>
+<p class="hint">Please leave out students’ names. Nothing is stored online. Your feedback goes straight into a message for you to send.</p>
+<button type="submit">Send feedback</button></form><p class="hint" id="done" role="status"></p>
+</section>
+<section id="got" hidden>
+<h1 id="from"></h1>
+<div class="who"><span class="dot" aria-hidden="true"></span><div><span class="s">Your step</span><b id="step2"></b></div></div>
+<div class="card"><div class="top" id="askedbox"><span class="s">You asked</span><p id="asked"></p></div><div class="in" id="saw2"></div></div>
+<div class="ask try" id="trybox"><span class="s">Try next</span><b id="next2"></b></div>
+<p class="hint">Open this on the phone that has DistillED Teach, then tap the button to add it to your step.</p>
+<a class="go" id="open">Open in the app</a>
+</section>
+<section id="none" hidden><h1>This link isn’t complete</h1><p>Open it again from the message you were sent. If it still doesn’t work, you can reply to the message instead.</p></section>
+<img class="logo b" src="logo.png" alt="DistillED" width="480" height="136"><img class="logo w" src="logo-white.png" alt="DistillED" width="480" height="136">
+</main>
+<script>
+// Everything is carried after the # in the link. Browsers never send that part to a website, so nothing here is stored or seen by anyone else.
+const $ = (id) => document.getElementById(id), put = (id, x) => { $(id).textContent = x; };
+const MAX = { k: 120, step: 120, class: 60, look: 200, to: 40, from: 60, who: 60, saw: 600, next: 200, d: 10 };
+const safe = (x) => encodeURIComponent(x).replace(/[!'()*]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+const pack = (o) => Object.entries(o).filter(([, v]) => v).map(([k, v]) => k + '=' + safe(v)).join('&');
+const pad = (n) => String(n).padStart(2, '0');
+function show() {
+  const q = new URLSearchParams(location.hash.slice(1)), v = {};
+  for (const k in MAX) v[k] = (q.get(k) || '').trim().slice(0, MAX[k]);
+  for (const id of ['ask', 'got', 'none']) $(id).hidden = true;
+  const dot = (id, name) => { $(id).querySelector('.dot').textContent = (name || '').slice(0, 1).toUpperCase() || '✓'; };
+  if (!v.k || !v.step) { $('none').hidden = false; return; }
+  if (v.saw) {
+    dot('got', v.who); put('from', v.who ? 'Feedback from ' + v.who : 'Your colleague’s feedback'); put('step2', v.step); put('saw2', v.saw); put('asked', v.look); $('askedbox').hidden = !v.look; put('next2', v.next); $('trybox').hidden = !v.next;
+    $('open').href = 'distilled://focus?' + pack({ k: v.k, step: v.step, look: v.look, who: v.who, saw: v.saw, next: v.next, d: v.d });
+    $('got').hidden = false; return;
+  }
+  const me = v.from || 'Your colleague';
+  dot('ask', v.from); put('hi', v.to ? 'Thanks for visiting, ' + v.to : 'Thanks for visiting'); put('by', me + ' is working on'); put('step', v.step + (v.class ? ', with ' + v.class : '')); put('lookby', (v.from || 'They') + ' asked you to look for'); put('look', v.look); $('lookbox').hidden = !v.look; $('namebox').hidden = !!v.to;
+  $('f').onsubmit = async (e) => {
+    e.preventDefault(); put('done', '');
+    const saw = $('saw').value.trim(), next = $('next').value.trim(), who = v.to || $('name').value.trim(), n = new Date();
+    if (!saw) { $('saw').focus(); put('done', 'Add what you saw first.'); return; }
+    const link = location.href.split('#')[0] + '#' + pack({ k: v.k, step: v.step, look: v.look, who, saw, next, d: n.getFullYear() + '-' + pad(n.getMonth() + 1) + '-' + pad(n.getDate()) });
+    const text = 'Hi' + (v.from ? ' ' + v.from : '') + ',\n\nHere’s my feedback on “' + v.step + '”.\n\nWhat I saw: ' + saw + (next ? '\n\nOne thing to try next: ' + next : '') + '\n\nTap this link to save it in your app:\n' + link;
+    const copy = async () => { try { await navigator.clipboard.writeText(text); put('done', 'Copied. Now paste it into a message to ' + (v.from || 'your colleague') + '.'); } catch { put('done', 'It couldn’t be copied. Please reply to the message instead.'); } };
+    if (!navigator.share) return copy();
+    try { await navigator.share({ text }); put('done', 'Thank you. Once your message is sent, you can close this page.'); } catch (x) { if (x.name !== 'AbortError') copy(); }
+  };
+  $('ask').hidden = false;
+}
+addEventListener('hashchange', show); show();
+</script></body></html>
