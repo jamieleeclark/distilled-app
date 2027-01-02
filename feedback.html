@@ -47,7 +47,7 @@ let list; // the app's public list of ideas, fetched once
 const ideas = () => (list ??= fetch('v1/editions.json').then((r) => r.json()).catch(() => { list = undefined; return []; }));
 const pack = (o) => Object.entries(o).filter(([, v]) => v).map(([k, v]) => k + '=' + safe(v)).join('&');
 const pad = (n) => String(n).padStart(2, '0');
-async function show() {
+function show() {
   const q = new URLSearchParams(location.hash.slice(1)), v = {};
   for (const k in MAX) v[k] = (q.get(k) || '').trim().slice(0, MAX[k]);
   for (const id of ['ask', 'got', 'none']) $(id).hidden = true;
@@ -56,20 +56,22 @@ async function show() {
   v.k = v.k.replace(/\.(\d+)$/, '#$1'); // a # can't be used twice in a link, so it's sent as a dot
   const [id, n] = v.k.split('#');
   if (!/^[a-z0-9-]+$/.test(id) || !n) { $('none').hidden = false; return; }
-  // The step's name only comes in the link if the teacher has changed it.
-  const own = v.step, here = location.hash;
-  if (!v.step) {
-    const idea = (await ideas()).find((e) => e.id === id);
-    if (here !== location.hash) return;
-    v.step = plain(idea?.steps?.[n]?.t ?? '') || id.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
+  // The step's name only comes in the link if the teacher has changed it. Otherwise it's filled in as soon as it's found, without holding up the page.
+  const own = v.step, here = location.hash, tail = v.class ? ', with ' + v.class : '';
+  const name = () => { put('step', v.step + tail); put('step2', v.step); };
+  if (!own) {
+    v.step = id.replace(/-/g, ' ').replace(/(^| )[a-z]/g, (c) => c.toUpperCase()); // the idea's name until then
+    ideas().then((all) => { const s = all.find((e) => e.id === id)?.steps?.[n]; if (s && here === location.hash) { v.step = plain(s.t); name(); open(); } });
   }
+  const open = () => { $('open').href = 'distilled://focus?' + pack({ k: v.k, step: v.step, look: v.look, who: v.who, saw: v.saw, next: v.next, d: v.d }); };
+  name();
   if (v.saw) {
-    dot('got', v.who); put('from', v.who ? 'Feedback from ' + v.who : 'Your colleague’s feedback'); put('step2', v.step); put('saw2', v.saw); put('asked', v.look); $('askedbox').hidden = !v.look; put('next2', v.next); $('trybox').hidden = !v.next;
-    $('open').href = 'distilled://focus?' + pack({ k: v.k, step: v.step, look: v.look, who: v.who, saw: v.saw, next: v.next, d: v.d });
+    dot('got', v.who); put('from', v.who ? 'Feedback from ' + v.who : 'Your colleague’s feedback'); put('saw2', v.saw); put('asked', v.look); $('askedbox').hidden = !v.look; put('next2', v.next); $('trybox').hidden = !v.next;
+    open();
     $('got').hidden = false; return;
   }
   const me = v.from || 'Your colleague';
-  dot('ask', v.from); put('hi', v.to ? 'Thanks for visiting, ' + v.to : 'Thanks for visiting'); put('by', me + ' is working on'); put('step', v.step + (v.class ? ', with ' + v.class : '')); put('lookby', (v.from || 'They') + ' asked you to look for'); put('look', v.look); $('lookbox').hidden = !v.look; $('namebox').hidden = !!v.to;
+  dot('ask', v.from); put('hi', v.to ? 'Thanks for visiting, ' + v.to : 'Thanks for visiting'); put('by', me + ' is working on'); put('lookby', (v.from || 'They') + ' asked you to look for'); put('look', v.look); $('lookbox').hidden = !v.look; $('namebox').hidden = !!v.to;
   // What the step is. A teacher's own version comes in the link. Otherwise it's looked up in the app's public list of ideas, and only when it's asked for.
   $('about').open = false; $('info').replaceChildren();
   $('about').ontoggle = async () => {
