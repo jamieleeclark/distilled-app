@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Feedback from a visit | DistillED Teach</title><meta property="og:title" content="Feedback from a visit"><meta property="og:description" content="Two short questions, for a colleague who has visited a lesson."><meta property="og:site_name" content="DistillED Teach">
+<title>Feedback from a visit | DistillED Teach</title><meta property="og:title" content="Feedback from a visit"><meta property="og:description" content="Two short questions, for a colleague who has visited a lesson."><meta property="og:site_name" content="DistillED Teach"><meta property="og:type" content="website"><meta property="og:image" content="https://jamieleeclark.github.io/distilled-app/feedback.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="DistillED. Feedback from a visit."><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#fff;--ink:#19273a;--dim:#526071;--soft:#e7f4f0;--line:#d5e2df;--key:#0f7560;--card:#fff}
 @media(prefers-color-scheme:dark){:root{--bg:#111b29;--ink:#f2f7f6;--dim:#aebbc8;--soft:#1d3140;--line:#2d4152;--key:#5fd0b6;--card:#1a2838}}
@@ -41,15 +41,28 @@ label{display:block;font-weight:700;font-size:15px;margin:22px 0 8px}textarea,in
 const $ = (id) => document.getElementById(id), put = (id, x) => { $(id).textContent = x; };
 const MAX = { k: 120, step: 120, x: 600, class: 60, look: 200, to: 40, from: 60, who: 60, saw: 600, next: 200, d: 10 };
 const safe = (x) => encodeURIComponent(x).replace(/[!'()*]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+const neat = (o) => pack(o).replace(/%20/g, '+'); // for links people can see
+const plain = (x) => new DOMParser().parseFromString(String(x), 'text/html').body.textContent;
+let list; // the app's public list of ideas, fetched once
+const ideas = () => (list ??= fetch('v1/editions.json').then((r) => r.json()).catch(() => { list = undefined; return []; }));
 const pack = (o) => Object.entries(o).filter(([, v]) => v).map(([k, v]) => k + '=' + safe(v)).join('&');
 const pad = (n) => String(n).padStart(2, '0');
-function show() {
+async function show() {
   const q = new URLSearchParams(location.hash.slice(1)), v = {};
   for (const k in MAX) v[k] = (q.get(k) || '').trim().slice(0, MAX[k]);
   for (const id of ['ask', 'got', 'none']) $(id).hidden = true;
   // Their initial, or a small person if there's no name.
   const dot = (id, name) => { const x = $(id).querySelector('.dot'); if (name) x.textContent = [...name][0].toUpperCase(); else x.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>'; };
-  if (!v.k || !v.step) { $('none').hidden = false; return; }
+  v.k = v.k.replace(/\.(\d+)$/, '#$1'); // a # can't be used twice in a link, so it's sent as a dot
+  const [id, n] = v.k.split('#');
+  if (!/^[a-z0-9-]+$/.test(id) || !n) { $('none').hidden = false; return; }
+  // The step's name only comes in the link if the teacher has changed it.
+  const own = v.step, here = location.hash;
+  if (!v.step) {
+    const idea = (await ideas()).find((e) => e.id === id);
+    if (here !== location.hash) return;
+    v.step = plain(idea?.steps?.[n]?.t ?? '') || id.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
+  }
   if (v.saw) {
     dot('got', v.who); put('from', v.who ? 'Feedback from ' + v.who : 'Your colleague’s feedback'); put('step2', v.step); put('saw2', v.saw); put('asked', v.look); $('askedbox').hidden = !v.look; put('next2', v.next); $('trybox').hidden = !v.next;
     $('open').href = 'distilled://focus?' + pack({ k: v.k, step: v.step, look: v.look, who: v.who, saw: v.saw, next: v.next, d: v.d });
@@ -58,15 +71,13 @@ function show() {
   const me = v.from || 'Your colleague';
   dot('ask', v.from); put('hi', v.to ? 'Thanks for visiting, ' + v.to : 'Thanks for visiting'); put('by', me + ' is working on'); put('step', v.step + (v.class ? ', with ' + v.class : '')); put('lookby', (v.from || 'They') + ' asked you to look for'); put('look', v.look); $('lookbox').hidden = !v.look; $('namebox').hidden = !!v.to;
   // What the step is. A teacher's own version comes in the link. Otherwise it's looked up in the app's public list of ideas, and only when it's asked for.
-  const [id, n] = v.k.split('#');
   $('about').open = false; $('info').replaceChildren();
   $('about').ontoggle = async () => {
     const box = $('info');
     if (!$('about').open || box.firstChild) return;
-    const say = (x) => { const p = document.createElement('p'); p.textContent = x; box.append(p); return p; }, plain = (x) => new DOMParser().parseFromString(String(x), 'text/html').body.textContent;
+    const say = (x) => { const p = document.createElement('p'); p.textContent = x; box.append(p); return p; };
     const wait = say('One moment…');
-    let idea;
-    try { idea = (await (await fetch('v1/editions.json')).json()).find((e) => e.id === id); } catch {}
+    const idea = (await ideas()).find((e) => e.id === id);
     const words = v.x ? v.x.split(/\n\s*\n/) : (idea?.steps?.[n]?.x ?? []).map(plain);
     wait.remove();
     if (!words.length) { say('This couldn’t be loaded. ' + (v.from || 'Your colleague') + ' can tell you more.'); return; }
@@ -77,7 +88,7 @@ function show() {
     e.preventDefault(); put('done', '');
     const saw = $('saw').value.trim(), next = $('next').value.trim(), who = v.to || $('name').value.trim(), n = new Date();
     if (!saw) { $('saw').focus(); put('done', 'Add what you saw first.'); return; }
-    const link = location.href.split('#')[0] + '#' + pack({ k: v.k, step: v.step, look: v.look, who, saw, next, d: n.getFullYear() + '-' + pad(n.getMonth() + 1) + '-' + pad(n.getDate()) });
+    const link = location.href.split('#')[0] + '#' + neat({ k: v.k.replace('#', '.'), step: own, look: v.look, who, saw, next, d: n.getFullYear() + '-' + pad(n.getMonth() + 1) + '-' + pad(n.getDate()) });
     const text = 'Hi' + (v.from ? ' ' + v.from : '') + ',\n\nHere’s my feedback on “' + v.step + '”.\n\nWhat I saw: ' + saw + (next ? '\n\nOne thing to try next: ' + next : '') + '\n\nTap this link to save it in your app:\n' + link;
     const copy = async () => { try { await navigator.clipboard.writeText(text); put('done', 'Copied. Now paste it into a message to ' + (v.from || 'your colleague') + '.'); } catch { put('done', 'It couldn’t be copied. Please reply to the message instead.'); } };
     if (!navigator.share) return copy();
